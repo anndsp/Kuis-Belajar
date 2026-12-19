@@ -367,8 +367,8 @@
       gap: 14px;
     }
     .latihan-thumb {
-      width: 48px;
-      height: 48px;
+      width: 64px;
+      height: 64px;
       border-radius: 12px;
       background: var(--purple-soft);
       color: var(--purple-dark);
@@ -378,6 +378,13 @@
       font-size: 18px;
       font-weight: 800;
       flex-shrink: 0;
+      overflow: hidden;
+    }
+    .latihan-thumb img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
     }
     .latihan-thumb.hijau { background: #ecfccb; color: #3f6212; }
     .latihan-tag {
@@ -596,10 +603,16 @@
     return list.map((nama, idx) => {
       const jumlah = BANK_MATERI[nama].length;
       const estimasi = Math.max(5, Math.ceil(jumlah * 1.5));
+      const ikonCadangan = idx % 2 === 1 ? '✓' : '≡';
+      const foto = GAMBAR_MATERI[nama];
+      const isiThumb = foto
+        ? `<img src="${foto}" alt="${nama}" onerror="this.parentElement.innerHTML='${ikonCadangan}'">`
+        : ikonCadangan;
+
       return `
         <div class="latihan-card">
           <div class="latihan-left">
-            <div class="latihan-thumb ${idx % 2 === 1 ? 'hijau' : ''}">${idx % 2 === 1 ? '✓' : '≡'}</div>
+            <div class="latihan-thumb ${idx % 2 === 1 ? 'hijau' : ''}">${isiThumb}</div>
             <div>
               <div class="latihan-tag">TWK</div>
               <h4>${nama}</h4>
@@ -617,7 +630,7 @@
     const semuaMateri = Object.keys(BANK_MATERI);
     // Cari materi pertama yang belum selesai; kalau sudah semua, balik ke awal
     const kunciAktif = semuaMateri.find(m => !materiSelesai.includes(m)) || semuaMateri[0] || "Sejarah BPUPKI";
-    const fileGambar = GAMBAR_MATERI[kunciAktif] || "piagam-jakarta.jpeg";
+    const fileGambar = GAMBAR_MATERI[kunciAktif] || "Piagam Jakarta.jpeg";
 
     const sisa = Math.max(0, targetMingguIni - selesaiMingguIni);
     const namaHari = ["Sen", "Sel", "Rab", "Kam", "Jum", "Sab", "Min"];
