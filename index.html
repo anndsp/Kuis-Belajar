@@ -606,15 +606,25 @@
     return salinan;
   }
 
+  let filterAktif = "SEMUA";
+  
    function cekKategori(nama) {
     if (typeof SOAL_TIU !== "undefined" && SOAL_TIU[nama]) return "TIU";
     if (typeof SOAL_TKP !== "undefined" && SOAL_TKP[nama]) return "TKP";
     return "TWK";
   }
 
-  function buatHtmlLatihan(batasi = null) {
-    const kunci = Object.keys(BANK_MATERI);
+  function buatHtmlLatihan(batasi = null, kategoriFilter = "SEMUA") {
+    let kunci = Object.keys(BANK_MATERI);
+    if (kategoriFilter !== "SEMUA") {
+      kunci = kunci.filter(nama => cekKategori(nama) === kategoriFilter);
+    }
     const list = batasi ? kunci.slice(0, batasi) : kunci;
+
+    if (list.length === 0) {
+      return `<p class="subtext">Belum ada paket soal untuk kategori ${kategoriFilter}.</p>`;
+    }
+
     return list.map((nama, idx) => {
       const jumlah = BANK_MATERI[nama].length;
       const estimasi = Math.max(5, Math.ceil(jumlah * 1.5));
@@ -639,6 +649,20 @@
         </div>
       `;
     }).join("");
+  }
+
+  function buatTombolFilter(tujuan) {
+    const daftar = ["SEMUA", "TWK", "TIU", "TKP"];
+    return `
+      <div class="btn-row" style="margin-top:0; margin-bottom:20px;">
+        ${daftar.map(k => `
+          <button class="${filterAktif === k ? 'btn-primary' : 'btn-secondary'}"
+            onclick="filterAktif='${k}'; ${tujuan}('${k}')">
+            ${k === "SEMUA" ? "Semua" : k}
+          </button>
+        `).join("")}
+      </div>
+    `;
   }
 
   function tampilkanBeranda() {
@@ -703,35 +727,35 @@
         </div>
         <button class="link-ungu" onclick="tampilkanMateri()">Semua pelajaran →</button>
       </div>
-      <div class="skd-grid">
-        <div class="skd-card skd-twk" onclick="tampilkanLatihan()">
+            <div class="skd-grid">
+        <div class="skd-card skd-twk" onclick="tampilkanLatihan('TWK')">
           <div class="skd-top">
             <div class="skd-icon">📜</div>
             <div class="arrow-circle">›</div>
           </div>
           <div>
             <h4>TWK</h4>
-            <p>${Object.keys(BANK_MATERI).length} paket tersedia</p>
+            <p>${typeof SOAL_TWK !== "undefined" ? Object.keys(SOAL_TWK).length : 0} paket tersedia</p>
           </div>
         </div>
-        <div class="skd-card skd-tiu" onclick="tampilkanMateri()">
+        <div class="skd-card skd-tiu" onclick="tampilkanLatihan('TIU')">
           <div class="skd-top">
             <div class="skd-icon">🧮</div>
             <div class="arrow-circle">›</div>
           </div>
           <div>
             <h4>TIU</h4>
-            <p>Segera ditambahkan</p>
+            <p>${typeof SOAL_TIU !== "undefined" ? Object.keys(SOAL_TIU).length : 0} paket tersedia</p>
           </div>
         </div>
-        <div class="skd-card skd-tkp" onclick="tampilkanMateri()">
+        <div class="skd-card skd-tkp" onclick="tampilkanLatihan('TKP')">
           <div class="skd-top">
             <div class="skd-icon">🤝</div>
             <div class="arrow-circle">›</div>
           </div>
           <div>
             <h4>TKP</h4>
-            <p>Segera ditambahkan</p>
+            <p>${typeof SOAL_TKP !== "undefined" ? Object.keys(SOAL_TKP).length : 0} paket tersedia</p>
           </div>
         </div>
       </div>
@@ -749,17 +773,19 @@
     `;
   }
 
-  function tampilkanMateri() {
+   function tampilkanMateri(kategori = "SEMUA") {
+    filterAktif = kategori;
     setNavAktif("nav-materi");
     app.innerHTML = `
       <div class="greeting-row">
         <div>
           <h1>Daftar Materi</h1>
-          <p class="subtext">Semua modul aktif dari file soal.js tampil otomatis di sini.</p>
+          <p class="subtext">Pilih kategori TWK, TIU, atau TKP di bawah ini.</p>
         </div>
       </div>
+      ${buatTombolFilter("tampilkanMateri")}
       <div class="latihan-grid">
-        ${buatHtmlLatihan()}
+        ${buatHtmlLatihan(null, filterAktif)}
       </div>
       <div class="btn-row">
         <button class="btn-secondary" onclick="tampilkanBeranda()">← Kembali ke Beranda</button>
@@ -767,7 +793,8 @@
     `;
   }
 
-  function tampilkanLatihan() {
+  function tampilkanLatihan(kategori = "SEMUA") {
+    filterAktif = kategori;
     setNavAktif("nav-latihan");
     app.innerHTML = `
       <div class="greeting-row">
@@ -780,8 +807,9 @@
           </label>
         </div>
       </div>
+      ${buatTombolFilter("tampilkanLatihan")}
       <div class="latihan-grid">
-        ${buatHtmlLatihan()}
+        ${buatHtmlLatihan(null, filterAktif)}
       </div>
     `;
   }
