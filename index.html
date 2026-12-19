@@ -606,12 +606,19 @@
     return salinan;
   }
 
+   function cekKategori(nama) {
+    if (typeof SOAL_TIU !== "undefined" && SOAL_TIU[nama]) return "TIU";
+    if (typeof SOAL_TKP !== "undefined" && SOAL_TKP[nama]) return "TKP";
+    return "TWK";
+  }
+
   function buatHtmlLatihan(batasi = null) {
     const kunci = Object.keys(BANK_MATERI);
     const list = batasi ? kunci.slice(0, batasi) : kunci;
     return list.map((nama, idx) => {
       const jumlah = BANK_MATERI[nama].length;
       const estimasi = Math.max(5, Math.ceil(jumlah * 1.5));
+      const kategori = cekKategori(nama);
       const ikonCadangan = idx % 2 === 1 ? '✓' : '≡';
       const foto = GAMBAR_MATERI[nama];
       const isiThumb = foto
@@ -623,7 +630,7 @@
           <div class="latihan-left">
             <div class="latihan-thumb ${idx % 2 === 1 ? 'hijau' : ''}">${isiThumb}</div>
             <div>
-              <div class="latihan-tag">TWK</div>
+              <div class="latihan-tag">${kategori}</div>
               <h4>${nama}</h4>
               <div class="latihan-info">${jumlah} soal · ±${estimasi} menit</div>
             </div>
@@ -818,7 +825,7 @@
           <div class="progress-fill" style="width:${persen}%;"></div>
         </div>
         <div class="info-atas">
-          <span>TWK · ${judulAktif}</span>
+          <span>${cekKategori(judulAktif.replace(" (Perbaikan)", ""))} · ${judulAktif}</span>
           <span>Soal ${indeks + 1}/${daftarSoalAktif.length} | Skor: ${skor}</span>
         </div>
         <h3 style="margin-top:0; font-size:20px; line-height:1.4;">${s.tanya}</h3>
