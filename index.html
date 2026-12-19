@@ -562,6 +562,15 @@
   let skor = 0;
   let modeAcak = true;
 
+    // Menyimpan daftar materi yang sudah selesai
+  let materiSelesai = JSON.parse(localStorage.getItem("bcpns_materi_selesai") || "[]");
+
+  // Daftar foto sesuai nama kategori di soal.js (opsional)
+  const GAMBAR_MATERI = {
+    "Sejarah BPUPKI": "bpupki.jpg",
+    "Pancasila & UUD": "piagam-jakarta.jpg"
+  };
+  
   // Simpan progres sederhana di browser pengguna
   let selesaiMingguIni = parseInt(localStorage.getItem("bcpns_selesai") || "0", 10);
   const targetMingguIni = 5;
@@ -605,7 +614,11 @@
 
   function tampilkanBeranda() {
     setNavAktif("nav-beranda");
-    const kunciPertama = Object.keys(BANK_MATERI)[0] || "Sejarah BPUPKI";
+    const semuaMateri = Object.keys(BANK_MATERI);
+    // Cari materi pertama yang belum selesai; kalau sudah semua, balik ke awal
+    const kunciAktif = semuaMateri.find(m => !materiSelesai.includes(m)) || semuaMateri[0] || "Sejarah BPUPKI";
+    const fileGambar = GAMBAR_MATERI[kunciAktif] || "piagam-jakarta.jpg";
+
     const sisa = Math.max(0, targetMingguIni - selesaiMingguIni);
     const namaHari = ["Sen", "Sel", "Rab", "Kam", "Jum", "Sab", "Min"];
 
@@ -634,12 +647,12 @@
         <div class="hero-card">
           <div>
             <div class="pill-lanjut">📖 LANJUT BELAJAR</div>
-            <h2>${kunciPertama}</h2>
+            <h2>${kunciAktif}</h2>
             <div class="hero-meta">TWK · LATIHAN INTERAKTIF</div>
-            <button class="btn-lime" onclick="mulaiKuis('${kunciPertama}')">Lanjutkan Kuis →</button>
+            <button class="btn-lime" onclick="mulaiKuis('${kunciAktif}')">Lanjutkan Kuis →</button>
           </div>
           <div class="hero-img-box">
-            <img src="piagam-jakarta.jpg" alt="Piagam Jakarta" onerror="this.style.display='none'; this.parentElement.innerHTML='<span style=\\'font-size:13px; color:#ddd6fe; text-align:center; padding:12px;\\'>Unggah file piagam-jakarta.jpg ke GitHub untuk menampilkan ilustrasi</span>'">
+            <img src="${fileGambar}" alt="${kunciAktif}" onerror="this.style.display='none'; this.parentElement.innerHTML='<span style=\\'font-size:13px; color:#ddd6fe; text-align:center; padding:12px;\\'>Unggah file ${fileGambar} ke GitHub untuk menampilkan ilustrasi</span>'">
           </div>
         </div>
 
@@ -832,6 +845,10 @@
     } else {
       selesaiMingguIni++;
       localStorage.setItem("bcpns_selesai", String(selesaiMingguIni));
+      if (BANK_MATERI[judulAktif] && !materiSelesai.includes(judulAktif)) {
+        materiSelesai.push(judulAktif);
+        localStorage.setItem("bcpns_materi_selesai", JSON.stringify(materiSelesai));
+      }
       const persen = Math.round((skor / daftarSoalAktif.length) * 100);
       const tombolSalah = daftarSalah.length > 0
         ? `<button class="btn-primary" style="background:#b91c1c;" onclick="mulaiKuis('${judulAktif} (Perbaikan)', daftarSalah)">Ulangi Soal Salah (${daftarSalah.length})</button>`
