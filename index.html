@@ -22,6 +22,15 @@
       box-shadow: 0 4px 14px rgba(0,0,0,0.08);
     }
     h2 { margin-top: 0; color: #111827; }
+    .pembuka {
+      text-align: center;
+      padding: 20px 8px;
+    }
+    .pembuka p {
+      color: #4b5563;
+      line-height: 1.6;
+      margin-bottom: 24px;
+    }
     .btn-kategori {
       display: block;
       width: 100%;
@@ -98,6 +107,16 @@
   let indeks = 0;
   let skor = 0;
 
+  function tampilkanPembuka() {
+    app.innerHTML = `
+      <div class="pembuka">
+        <h2>Selamat Datang di Kuis Belajar</h2>
+        <p>Latihan pilihan ganda interaktif agar lebih mudah memahami materi dengan cepat dan bisa diulang kapan saja.</p>
+        <button class="btn-utama" onclick="tampilkanMenu()">Mulai Belajar →</button>
+      </div>
+    `;
+  }
+
   function tampilkanMenu() {
     let html = `<h2>Pilih Materi Belajar</h2>`;
     Object.keys(BANK_MATERI).forEach(namaMateri => {
@@ -106,6 +125,7 @@
         ${namaMateri} <span style="float:right; font-weight:normal; font-size:14px;">${jumlah} soal</span>
       </button>`;
     });
+    html += `<button class="btn-utama btn-kembali" onclick="tampilkanPembuka()">← Beranda</button>`;
     app.innerHTML = html;
   }
 
@@ -174,7 +194,7 @@
     }
   }
 
-  tampilkanMenu();
+  tampilkanPembuka();
 </script>
 </body>
 </html>
