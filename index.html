@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kuis Belajar Interaktif</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', Arial, sans-serif;
+      background: #f3f4f6;
+      margin: 0;
+      padding: 20px;
+      display: flex;
+      justify-content: center;
+    }
+    .kartu {
+      background: #ffffff;
+      width: 100%;
+      max-width: 560px;
+      padding: 24px;
+      border-radius: 14px;
+      box-shadow: 0 4px 14px rgba(0,0,0,0.08);
+    }
+    h2 { margin-top: 0; color: #111827; }
+    .btn-kategori {
+      display: block;
+      width: 100%;
+      padding: 14px;
+      margin: 10px 0;
+      background: #eff6ff;
+      color: #1d4ed8;
+      border: 1px solid #bfdbfe;
+      border-radius: 10px;
+      font-size: 16px;
+      font-weight: 600;
+      cursor: pointer;
+      text-align: left;
+    }
+    .btn-kategori:hover { background: #dbeafe; }
+    .pilihan {
+      display: block;
+      width: 100%;
+      text-align: left;
+      padding: 12px 14px;
+      margin: 8px 0;
+      border: 1px solid #d1d5db;
+      border-radius: 8px;
+      background: #fff;
+      cursor: pointer;
+      font-size: 15px;
+    }
+    .pilihan:hover:not(:disabled) { background: #f9fafb; }
+    .benar { background: #dcfce7 !important; border-color: #16a34a !important; color: #14532d; }
+    .salah { background: #fee2e2 !important; border-color: #dc2626 !important; color: #7f1d1d; }
+    #penjelasan {
+      margin-top: 14px;
+      padding: 12px;
+      background: #f0f9ff;
+      border-left: 4px solid #0284c7;
+      border-radius: 6px;
+      display: none;
+      font-size: 14px;
+      line-height: 1.5;
+    }
+    .btn-utama {
+      margin-top: 16px;
+      padding: 11px 20px;
+      background: #2563eb;
+      color: #fff;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 15px;
+    }
+    .btn-kembali {
+      background: #6b7280;
+      margin-right: 8px;
+    }
+    .info-atas {
+      display: flex;
+      justify-content: space-between;
+      font-size: 13px;
+      color: #6b7280;
+      margin-bottom: 12px;
+    }
+  </style>
+</head>
+<body>
+
+<div class="kartu" id="app"></div>
+
+<!-- Memanggil file bank soal -->
+<script src="soal.js"></script>
+<script>
+  const app = document.getElementById("app");
+  let daftarSoalAktif = [];
+  let judulAktif = "";
+  let indeks = 0;
+  let skor = 0;
+
+  function tampilkanMenu() {
+    let html = `<h2>Pilih Materi Belajar</h2>`;
+    Object.keys(BANK_MATERI).forEach(namaMateri => {
+      const jumlah = BANK_MATERI[namaMateri].length;
+      html += `<button class="btn-kategori" onclick="mulaiKuis('${namaMateri}')">
+        ${namaMateri} <span style="float:right; font-weight:normal; font-size:14px;">${jumlah} soal</span>
+      </button>`;
+    });
+    app.innerHTML = html;
+  }
+
+  function mulaiKuis(namaMateri) {
+    judulAktif = namaMateri;
+    daftarSoalAktif = [...BANK_MATERI[namaMateri]];
+    indeks = 0;
+    skor = 0;
+    tampilkanSoal();
+  }
+
+  function tampilkanSoal() {
+    const s = daftarSoalAktif[indeks];
+    app.innerHTML = `
+      <div class="info-atas">
+        <span>${judulAktif}</span>
+        <span>Soal ${indeks + 1}/${daftarSoalAktif.length} | Skor: ${skor}</span>
+      </div>
+      <h3 style="margin-top:0;">${s.tanya}</h3>
+      <div id="wadah-pilihan"></div>
+      <div id="penjelasan"></div>
+      <button class="btn-utama btn-kembali" onclick="tampilkanMenu()">Menu</button>
+      <button class="btn-utama" id="lanjut" style="display:none;" onclick="soalBerikutnya()">Lanjut →</button>
+    `;
+
+    const wadah = document.getElementById("wadah-pilihan");
+    s.opsi.forEach((teks, i) => {
+      const tombol = document.createElement("button");
+      tombol.className = "pilihan";
+      tombol.textContent = teks;
+      tombol.onclick = () => cekJawaban(tombol, i, s);
+      wadah.appendChild(tombol);
+    });
+  }
+
+  function cekJawaban(tombolDipilih, i, s) {
+    const semua = document.querySelectorAll(".pilihan");
+    semua.forEach(t => t.disabled = true);
+
+    if (i === s.kunci) {
+      tombolDipilih.classList.add("benar");
+      skor++;
+    } else {
+      tombolDipilih.classList.add("salah");
+      semua[s.kunci].classList.add("benar");
+    }
+
+    const box = document.getElementById("penjelasan");
+    box.textContent = s.info;
+    box.style.display = "block";
+    document.getElementById("lanjut").style.display = "inline-block";
+  }
+
+  function soalBerikutnya() {
+    indeks++;
+    if (indeks < daftarSoalAktif.length) {
+      tampilkanSoal();
+    } else {
+      app.innerHTML = `
+        <h2>Selesai!</h2>
+        <p>Materi: <b>${judulAktif}</b></p>
+        <p style="font-size:20px;">Skor akhir kamu: <b>${skor} / ${daftarSoalAktif.length}</b></p>
+        <button class="btn-utama btn-kembali" onclick="tampilkanMenu()">Pilih Materi Lain</button>
+        <button class="btn-utama" onclick="mulaiKuis('${judulAktif}')">Ulangi</button>
+      `;
+    }
+  }
+
+  tampilkanMenu();
+</script>
+</body>
+</html>
