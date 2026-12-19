@@ -617,7 +617,7 @@
     const semuaMateri = Object.keys(BANK_MATERI);
     // Cari materi pertama yang belum selesai; kalau sudah semua, balik ke awal
     const kunciAktif = semuaMateri.find(m => !materiSelesai.includes(m)) || semuaMateri[0] || "Sejarah BPUPKI";
-    const fileGambar = GAMBAR_MATERI[kunciAktif] || "piagam-jakarta.jpg";
+    const fileGambar = GAMBAR_MATERI[kunciAktif] || "piagam-jakarta.jpeg";
 
     const sisa = Math.max(0, targetMingguIni - selesaiMingguIni);
     const namaHari = ["Sen", "Sel", "Rab", "Kam", "Jum", "Sab", "Min"];
