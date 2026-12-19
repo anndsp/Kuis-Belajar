@@ -559,7 +559,17 @@
   </div>
 </footer>
 
-<script src="soal.js"></script>
+<script src="soal-twk.js"></script>
+<script src="soal-tiu.js"></script>
+<script src="soal-tkp.js"></script>
+<script>
+  // Gabungkan semua ke BANK_MATERI agar kode lama tetap jalan
+  const BANK_MATERI = {
+    ...SOAL_TWK,
+    ...SOAL_TIU,
+    ...SOAL_TKP
+  };
+
 <script>
   const app = document.getElementById("app");
   let daftarSoalAktif = [];
