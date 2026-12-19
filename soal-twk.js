@@ -1,4 +1,4 @@
-const BANK_MATERI = {
+const SOAL_TWK = {
 
   "Sejarah BPUPKI": [
     {
