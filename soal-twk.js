@@ -239,7 +239,7 @@ const SOAL_TWK = {
     kunci: 0,
     info: "Prof. Dr. Soepomo bukan anggota Panitia 9 (beliau lebih banyak berperan di Panitia Kecil Perancang UUD pada sidang kedua BPUPKI)."
   }
-]
+],
 
 "Sejarah PPKI": [
   {
