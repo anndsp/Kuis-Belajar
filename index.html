@@ -410,6 +410,29 @@
     }
     .btn-outline:hover { background: var(--purple-soft); border-color: var(--purple-mid); }
 
+        .nav-soal {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-bottom: 18px;
+    }
+    .no-soal {
+      width: 34px;
+      height: 34px;
+      border-radius: 8px;
+      border: 1.5px solid #e4e4e7;
+      background: #fff;
+      color: var(--text-main);
+      font-family: inherit;
+      font-size: 13px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    .no-soal:hover { border-color: var(--purple-mid); }
+    .no-soal.aktif { background: var(--purple-dark); color: #fff; border-color: var(--purple-dark); }
+    .no-soal.benar { background: var(--green-bg); color: #14532d; border-color: var(--green); }
+    .no-soal.salah { background: var(--red-bg); color: #7f1d1d; border-color: var(--red); }
+    
     /* Tampilan Kuis */
     .quiz-wrap {
       max-width: 680px;
@@ -575,6 +598,7 @@
   let daftarSalah = [];
   let judulAktif = "";
   let indeks = 0;
+  let jawabanPengguna = [];
   let skor = 0;
   let modeAcak = true;
 
@@ -845,14 +869,36 @@
     const sumber = soalKhusus || BANK_MATERI[namaMateri];
     daftarSoalAktif = modeAcak ? acakArray(sumber) : [...sumber];
     daftarSalah = [];
+    jawabanPengguna = new Array(daftarSoalAktif.length).fill(null);
     indeks = 0;
     skor = 0;
     tampilkanSoal();
   }
 
+    function pindahSoal(nomor) {
+    indeks = nomor;
+    tampilkanSoal();
+  }
+
   function tampilkanSoal() {
     const s = daftarSoalAktif[indeks];
-    const persen = Math.round(((indeks) / daftarSoalAktif.length) * 100);
+    const jumlahDijawab = jawabanPengguna.filter(j => j !== null).length;
+    const persen = Math.round((jumlahDijawab / daftarSoalAktif.length) * 100);
+    const gambarSoal = s.gambar
+      ? `<img src="${s.gambar}" alt="Gambar soal" style="width:100%; max-width:420px; height:auto; display:block; margin:12px auto 16px; border-radius:12px;" onerror="this.style.display='none'">`
+      : "";
+
+    const navHtml = daftarSoalAktif.map((_, i) => {
+      let cls = "no-soal";
+      if (i === indeks) cls += " aktif";
+      else if (jawabanPengguna[i] !== null) {
+        cls += jawabanPengguna[i] === daftarSoalAktif[i].kunci ? " benar" : " salah";
+      }
+      return `<button class="${cls}" onclick="pindahSoal(${i})">${i + 1}</button>`;
+    }).join("");
+
+    const sudahJawab = jawabanPengguna[indeks] !== null;
+
     app.innerHTML = `
       <div class="quiz-wrap">
         <div class="progress-bg">
@@ -862,12 +908,16 @@
           <span>${cekKategori(judulAktif.replace(" (Perbaikan)", ""))} · ${judulAktif}</span>
           <span>Soal ${indeks + 1}/${daftarSoalAktif.length} | Skor: ${skor}</span>
         </div>
+        <div class="nav-soal">${navHtml}</div>
         <h3 style="margin-top:0; font-size:20px; line-height:1.4;">${s.tanya}</h3>
+        ${gambarSoal}
         <div id="wadah-pilihan"></div>
         <div id="penjelasan"></div>
         <div class="btn-row">
           <button class="btn-secondary" onclick="tampilkanBeranda()">← Beranda</button>
-          <button class="btn-primary" id="lanjut" style="display:none;" onclick="soalBerikutnya()">Lanjut →</button>
+          <button class="btn-primary" id="lanjut" style="display:${sudahJawab ? 'inline-block' : 'none'};" onclick="soalBerikutnya()">
+            ${jumlahDijawab === daftarSoalAktif.length ? 'Lihat Hasil →' : 'Lanjut →'}
+          </button>
         </div>
       </div>
     `;
@@ -877,15 +927,28 @@
       const tombol = document.createElement("button");
       tombol.className = "pilihan";
       tombol.textContent = teks;
-      tombol.onclick = () => cekJawaban(tombol, i, s);
+      if (sudahJawab) {
+        tombol.disabled = true;
+        if (i === s.kunci) tombol.classList.add("benar");
+        else if (i === jawabanPengguna[indeks]) tombol.classList.add("salah");
+      } else {
+        tombol.onclick = () => cekJawaban(tombol, i, s);
+      }
       wadah.appendChild(tombol);
     });
+
+    if (sudahJawab) {
+      const box = document.getElementById("penjelasan");
+      box.textContent = s.info;
+      box.style.display = "block";
+    }
   }
 
   function cekJawaban(tombolDipilih, i, s) {
     const semua = document.querySelectorAll(".pilihan");
     semua.forEach(t => t.disabled = true);
 
+    jawabanPengguna[indeks] = i;
     if (i === s.kunci) {
       tombolDipilih.classList.add("benar");
       skor++;
@@ -895,15 +958,25 @@
       daftarSalah.push(s);
     }
 
+    const jumlahDijawab = jawabanPengguna.filter(j => j !== null).length;
     const box = document.getElementById("penjelasan");
     box.textContent = s.info;
     box.style.display = "block";
-    document.getElementById("lanjut").style.display = "inline-block";
+
+    const btnLanjut = document.getElementById("lanjut");
+    btnLanjut.textContent = jumlahDijawab === daftarSoalAktif.length ? 'Lihat Hasil →' : 'Lanjut →';
+    btnLanjut.style.display = "inline-block";
   }
 
   function soalBerikutnya() {
-    indeks++;
-    if (indeks < daftarSoalAktif.length) {
+    const berikutnyaKosong = jawabanPengguna.findIndex((j, i) => i > indeks && j === null);
+    const masihAdaKosong = jawabanPengguna.findIndex(j => j === null);
+
+    if (berikutnyaKosong !== -1) {
+      indeks = berikutnyaKosong;
+      tampilkanSoal();
+    } else if (masihAdaKosong !== -1) {
+      indeks = masihAdaKosong;
       tampilkanSoal();
     } else {
       selesaiMingguIni++;
@@ -917,12 +990,19 @@
         ? `<button class="btn-primary" style="background:#b91c1c;" onclick="mulaiKuis('${judulAktif} (Perbaikan)', daftarSalah)">Ulangi Soal Salah (${daftarSalah.length})</button>`
         : "";
 
+      const namaMateriAsli = judulAktif.replace(" (Perbaikan)", "");
+      const fileRangkuman = GAMBAR_RANGKUMAN[namaMateriAsli];
+      const gambarAkhir = fileRangkuman
+        ? `<img src="${fileRangkuman}" alt="Rangkuman ${namaMateriAsli}" style="width:100%; max-width:520px; height:auto; margin:16px auto; display:block; border-radius:12px;" onerror="this.style.display='none'">`
+        : "";
+
       app.innerHTML = `
         <div class="quiz-wrap" style="text-align:center;">
           <div class="greeting-top">KUIS SELESAI</div>
           <h2 style="margin-top:0;">${persen >= 80 ? 'Mantap, pertahankan!' : 'Yuk ulangi biar makin nempel!'}</h2>
           <p class="subtext">Materi: <b>${judulAktif}</b></p>
           <p style="font-size:32px; font-weight:800; margin:16px 0; color:var(--purple-dark);">${skor} / ${daftarSoalAktif.length} <span style="font-size:18px; color:var(--text-muted);">(${persen}%)</span></p>
+          ${gambarAkhir}
           <div class="btn-row" style="justify-content:center;">
             ${tombolSalah}
             <button class="btn-primary" onclick="mulaiKuis('${judulAktif}')">Ulangi Semua</button>
@@ -932,7 +1012,7 @@
       `;
     }
   }
-
+  
   tampilkanBeranda();
 </script>
 </body>
