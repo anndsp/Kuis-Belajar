@@ -384,9 +384,6 @@ const SOAL_TWK = {
     opsi: ["Otto Iskandardinata", "Achmad Soebardjo", "Ki Hajar Dewantara", "Iwa Kusumasumantri"],
     kunci: 0,
     info: "Panitia Kecil ini dipimpin oleh Otto Iskandardinata (dengan anggota termasuk Achmad Soebardjo, Sutarjo, Kasman Singodimedjo, dll.)."
-  },
-  {
-    gambar : "Alur Sejarah PPKI.jpeg"
   }
 ]
 };
