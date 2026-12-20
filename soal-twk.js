@@ -385,5 +385,5 @@ const SOAL_TWK = {
     kunci: 0,
     info: "Panitia Kecil ini dipimpin oleh Otto Iskandardinata (dengan anggota termasuk Achmad Soebardjo, Sutarjo, Kasman Singodimedjo, dll.)."
   }
-],
+]
 };
