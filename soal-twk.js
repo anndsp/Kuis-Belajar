@@ -240,4 +240,150 @@ const SOAL_TWK = {
     info: "Prof. Dr. Soepomo bukan anggota Panitia 9 (beliau lebih banyak berperan di Panitia Kecil Perancang UUD pada sidang kedua BPUPKI)."
   }
 ]
+
+"Sejarah PPKI": [
+  {
+    tanya: "Apa nama resmi PPKI dalam bahasa Jepang?",
+    opsi: ["Dokuritsu Junbii Chosakai", "Dokuritsu Junbii Inkai", "Chuo Sangi In", "Heiho"],
+    kunci: 1, // 0=A, 1=B, 2=C, 3=D
+    info: "Trik ingat: 'Inkai' = Persiapan (PPKI), sedangkan 'Chosakai' = Penyelidik (BPUPKI)."
+  },
+  {
+    tanya: "Kapan PPKI resmi dibentuk sebagai pengganti BPUPKI?",
+    opsi: ["1 Juni 1945", "22 Juni 1945", "7 Agustus 1945", "18 Agustus 1945"],
+    kunci: 2,
+    info: "PPKI dibentuk pada 7 Agustus 1945 (bertepatan dengan dibubarkannya BPUPKI)."
+  },
+  {
+    tanya: "Siapakah yang menjabat sebagai Ketua sekaligus Wakil Ketua PPKI?",
+    opsi: [
+      "Radjiman Widyodiningrat dan R.P. Soeroso",
+      "Ir. Soekarno dan Drs. Moh. Hatta",
+      "Ir. Soekarno dan Achmad Soebardjo",
+      "Drs. Moh. Hatta dan M. Yamin"
+    ],
+    kunci: 1,
+    info: "Ketua PPKI: Ir. Soekarno, Wakil Ketua PPKI: Drs. Moh. Hatta."
+  },
+  {
+    tanya: "Berapa jumlah anggota awal PPKI sebelum ditambah oleh Soekarno tanpa sepengetahuan Jepang?",
+    opsi: ["9 orang", "12 orang", "21 orang", "62 orang"],
+    kunci: 2,
+    info: "Awalnya berjumlah 21 orang (pilihan Jepang), lalu ditambah 6 orang oleh Soekarno menjadi 27 orang agar lebih mewakili seluruh Indonesia."
+  },
+  {
+    tanya: "Berikut ini adalah tugas utama PPKI, KECUALI...",
+    opsi: [
+      "Meresmikan pembukaan dan batang tubuh UUD 1945",
+      "Melanjutkan hasil kerja BPUPKI",
+      "Mempersiapkan pemindahan kekuasaan dari pemerintah Jepang kepada bangsa Indonesia",
+      "Merumuskan Piagam Jakarta bersama Panitia 9"
+    ],
+    kunci: 3,
+    info: "Piagam Jakarta dirumuskan oleh Panitia 9 pada masa BPUPKI, bukan tugas PPKI."
+  },
+  {
+    tanya: "Kapan sidang pertama PPKI dilaksanakan?",
+    opsi: ["17 Agustus 1945", "18 Agustus 1945", "19 Agustus 1945", "22 Agustus 1945"],
+    kunci: 1,
+    info: "Urutan sidang PPKI: Sidang 1 (18 Agu), Sidang 2 (19 Agu), Sidang 3 (22 Agu)."
+  },
+  {
+    tanya: "Manakah di bawah ini yang merupakan hasil keputusan dari sidang pertama PPKI pada 18 Agustus 1945?",
+    opsi: [
+      "Penetapan 12 kementerian dan 8 provinsi",
+      "Pembentukan KNIP, PNI, dan Badan Keamanan Rakyat (BKR)",
+      "Penetapan UUD 1945, pengesahan Pancasila, pemilihan Presiden-Wapres, dan pembentukan Komite Nasional",
+      "Pembubaran BPUPKI dan pembentukan Panitia 9"
+    ],
+    kunci: 2,
+    info: "Trik ingat Sidang 1 (18 Agu): UUD 45 + Pancasila, Presiden-Wapres, Komite Nasional."
+  },
+  {
+    tanya: "Berapa jumlah kementerian dan provinsi yang ditetapkan pada sidang kedua PPKI tanggal 19 Agustus 1945?",
+    opsi: ["8 kementerian dan 12 provinsi", "12 kementerian dan 8 provinsi", "10 kementerian dan 6 provinsi", "15 kementerian dan 8 provinsi"],
+    kunci: 1,
+    info: "Trik ingat Sidang 2 (19 Agu): '12 K-8 P' = 12 Kementerian dan 8 Provinsi."
+  },
+  {
+    tanya: "Apa saja tiga lembaga yang dibentuk pada sidang ketiga PPKI tanggal 22 Agustus 1945?",
+    opsi: [
+      "MPR, DPR, dan DPA",
+      "KNIP, PNI, dan BKR (Badan Keamanan Rakyat)",
+      "TNI, Polri, dan KPK",
+      "Kabinet, Provinsi, dan Karesidenan"
+    ],
+    kunci: 1,
+    info: "Trik ingat Sidang 3 (22 Agu): KNIP (Komite Nasional Indonesia Pusat), PNI (Partai Nasional Indonesia), dan BKR (cikal bakal TNI)."
+  },
+  {
+    tanya: "Pada sidang pertama PPKI (18 Agustus 1945), Ir. Soekarno dan Drs. Moh. Hatta dipilih sebagai Presiden dan Wakil Presiden secara aklamasi atas usulan...",
+    opsi: ["Otto Iskandardinata", "Achmad Soebardjo", "Muhammad Yamin", "dr. Soepomo"],
+    kunci: 0,
+    info: "Otto Iskandardinata mengusulkan agar pemilihan Presiden dan Wakil Presiden dilakukan secara aklamasi."
+  },
+  {
+    tanya: "Delapan provinsi pertama di Indonesia yang ditetapkan pada sidang kedua PPKI (19 Agustus 1945) adalah sebagai berikut, KECUALI...",
+    opsi: ["Sumatera", "Jawa Barat", "Bali", "Sunda Kecil"],
+    kunci: 2,
+    info: "8 Provinsi awal: Sumatera, Jawa Barat, Jawa Tengah, Jawa Timur, Borneo (Kalimantan), Sulawesi, Maluku, dan Sunda Kecil (mencakup Bali & Nusa Tenggara)."
+  },
+  {
+    tanya: "Mengapa Ir. Soekarno menambah 6 orang anggota PPKI dari 21 menjadi 27 orang tanpa sepengetahuan Jepang?",
+    opsi: [
+      "Agar jumlahnya sama dengan anggota BPUPKI",
+      "Agar PPKI terlihat murni sebagai badan bentukan bangsa Indonesia, bukan alat Jepang",
+      "Karena ada 6 anggota awal yang mengundurkan diri",
+      "Untuk menggantikan anggota dari golongan Jepang"
+    ],
+    kunci: 1,
+    info: "Penambahan 6 anggota menegaskan bahwa kemerdekaan Indonesia adalah usaha bangsa sendiri, bukan hadiah dari Jepang."
+  },
+  {
+    tanya: "Kapan dan di mana Ir. Soekarno, Drs. Moh. Hatta, dan Dr. Radjiman Widyodiningrat dipanggil oleh Marsekal Terauchi untuk membahas pembentukan PPKI?",
+    opsi: [
+      "9 Agustus 1945 di Saigon",
+      "12 Agustus 1945 di Dalat, Vietnam",
+      "14 Agustus 1945 di Jakarta",
+      "16 Agustus 1945 di Rengasdengklok"
+    ],
+    kunci: 1, // 0=A, 1=B, 2=C, 3=D
+    info: "Pada 12 Agustus 1945, ketiga tokoh tersebut bertemu Jenderal/Marsekal Terauchi di Dalat, Vietnam. Di sana Jepang menjanjikan kemerdekaan Indonesia pada 24 Agustus 1945."
+  },
+  {
+    tanya: "Apa tujuan utama pembentukan PNI (Partai Nasional Indonesia) pada sidang ketiga PPKI tanggal 22 Agustus 1945?",
+    opsi: [
+      "Menjadi satu-satunya partai negara (staatspartij) untuk mempersatukan rakyat",
+      "Menggantikan peran MPR dan DPR sementara",
+      "Menjadi partai oposisi terhadap kabinet Soekarno",
+      "Mengurus diplomasi luar negeri Indonesia"
+    ],
+    kunci: 0,
+    info: "Awalnya PNI dirancang sebagai partai tunggal negara, namun akhirnya dibatalkan setelah terbitnya Maklumat Pemerintah tanggal 3 November 1945 yang membuka sistem multipartai."
+  },
+  {
+    tanya: "Badan Keamanan Rakyat (BKR) yang dibentuk pada sidang ketiga PPKI (22 Agustus 1945) kemudian berkembang menjadi tentara resmi pertama Indonesia yang bernama...",
+    opsi: ["PETA", "TKR (Tentara Keamanan Rakyat)", "KNIL", "Heiho"],
+    kunci: 1,
+    info: "Trik ingat urutan: BKR (22 Agu 1945) -> TKR (5 Okt 1945) -> TRI -> TNI."
+  },
+  {
+    tanya: "Pada sidang pertama PPKI (18 Agustus 1945), sebelum MPR dan DPR terbentuk, kekuasaan legislatif sementara untuk membantu Presiden dijalankan oleh...",
+    opsi: ["Dewan Pertimbangan Agung", "Komite Nasional Indonesia (KNI/KNIP)", "Kabinet Presidensial", "Badan Perancang UUD"],
+    kunci: 1,
+    info: "Sesuai Aturan Peralihan Pasal IV UUD 1945, sebelum MPR/DPR/DPA terbentuk, segala kekuasaan dijalankan oleh Presiden dengan bantuan sebuah Komite Nasional."
+  },
+  {
+    tanya: "Kapan PPKI secara resmi dibubarkan setelah tugas-tugas utamanya dalam membentuk perangkat negara selesai?",
+    opsi: ["22 Agustus 1945", "29 Agustus 1945", "5 Oktober 1945", "3 November 1945"],
+    kunci: 1,
+    info: "PPKI resmi dibubarkan pada 29 Agustus 1945, tepat saat Komite Nasional Indonesia Pusat (KNIP) dilantik untuk mengambil alih peran sementara."
+  },
+  {
+    tanya: "Dalam sidang kedua PPKI tanggal 19 Agustus 1945, panitia kecil yang bertugas membahas pembagian wilayah Indonesia (8 provinsi) dan departemen/kementerian dipimpin oleh...",
+    opsi: ["Otto Iskandardinata", "Achmad Soebardjo", "Ki Hajar Dewantara", "Iwa Kusumasumantri"],
+    kunci: 0,
+    info: "Panitia Kecil ini dipimpin oleh Otto Iskandardinata (dengan anggota termasuk Achmad Soebardjo, Sutarjo, Kasman Singodimedjo, dll.)."
+  }
+],
 };
