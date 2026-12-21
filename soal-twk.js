@@ -1657,6 +1657,7 @@ const SOAL_TWK = {
     }
   ],
 
+  "Lembaga Pemerintahan": {
   "Majelis Permusyawaratan Rakyat (MPR)": [
     {
       tanya: "Berapakah jumlah anggota MPR periode 2009–2014 beserta komposisinya?",
@@ -2132,7 +2133,8 @@ const SOAL_TWK = {
       kunci: 0,
       info: "Anggota BPK 2004–2009: Anwar Nasution (Ketua), Abdullah Zainie, Imran, I Gusti Agung Rai, Hasan Bisri, Udju Djuhaeri, Baharuddin Aritonang."
     }
-  ],
+  ]
+  },
 
   "Pengertian, Sejarah & Asas Pemilu": [
     {
