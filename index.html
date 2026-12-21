@@ -745,16 +745,7 @@
         `;
       }
 
-    return list.map((nama, idx) => {
-      const jumlah = BANK_MATERI[nama].length;
-      const estimasi = Math.max(5, Math.ceil(jumlah * 1.5));
-      const kategori = cekKategori(nama);
-      const ikonCadangan = idx % 2 === 1 ? '✓' : '≡';
-      const foto = GAMBAR_MATERI[nama];
-      const isiThumb = foto
-        ? `<img src="${foto}" alt="${nama}" onerror="this.parentElement.innerHTML='${ikonCadangan}'">`
-        : ikonCadangan;
-
+      // Jika data berupa Array biasa (tanpa sub-bab)
       return `
         <div class="latihan-card">
           <div class="latihan-left">
@@ -765,24 +756,10 @@
               <div class="latihan-info">${jumlah} soal · ±${estimasi} menit</div>
             </div>
           </div>
-          <button class="btn-outline" onclick="mulaiKuis('${nama}')">Mulai kuis →</button>
+          <button class="btn-outline" onclick="mulaiKuis('${nama.replace(/'/g, "\\'")}')">Mulai kuis →</button>
         </div>
       `;
     }).join("");
-  }
-
-  function buatTombolFilter(tujuan) {
-    const daftar = ["SEMUA", "TWK", "TIU", "TKP"];
-    return `
-      <div class="btn-row" style="margin-top:0; margin-bottom:20px;">
-        ${daftar.map(k => `
-          <button class="${filterAktif === k ? 'btn-primary' : 'btn-secondary'}"
-            onclick="filterAktif='${k}'; ${tujuan}('${k}')">
-            ${k === "SEMUA" ? "Semua" : k}
-          </button>
-        `).join("")}
-      </div>
-    `;
   }
 
   function tampilkanBeranda() {
@@ -1107,7 +1084,7 @@
           ${gambarAkhir}
           <div class="btn-row" style="justify-content:center;">
             ${tombolSalah}
-            <button class="btn-primary" onclick="mulaiKuis('${judulAktif}')">Ulangi Semua</button>
+            <button class="btn-primary" onclick="const bagian = '${judulAktif.replace(/'/g, "\\'")}'; mulaiKuis(bagian.split(' — ')[0], null, bagian.split(' — ')[1] || null)">Ulangi Semua</button>
             <button class="btn-secondary" onclick="tampilkanBeranda()">Ke Beranda</button>
           </div>
         </div>
