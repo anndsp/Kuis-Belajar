@@ -385,5 +385,913 @@ const SOAL_TWK = {
     kunci: 0,
     info: "Panitia Kecil ini dipimpin oleh Otto Iskandardinata (dengan anggota termasuk Achmad Soebardjo, Sutarjo, Kasman Singodimedjo, dll.)."
   }
-]
+],
+
+"TWK Tata Negara": [
+  {
+    tanya: "Negara adalah alat masyarakat untuk mengatur hubungan antara manusia dalam masyarakat tersebut. Pernyataan ini merupakan pengertian negara ditinjau dari segi negara sebagai:",
+    opsi: [
+      "Organisasi politik",
+      "Organisasi kesusilaan",
+      "Organisasi integralistik",
+      "Organisasi kekuasaan",
+      "Organisasi kemasyarakatan"
+    ],
+    kunci: 3, // 0=A, 1=B, 2=C, 3=D, 4=E
+    info: "Menurut Logemann dan Harold J. Laski, negara sebagai organisasi kekuasaan adalah alat masyarakat yang memiliki kekuasaan untuk mengatur hubungan antarmanusia."
+  },
+  {
+    tanya: "Unsur-unsur berdirinya negara secara konstitutif adalah...",
+    opsi: [
+      "Rakyat, penduduk, dan wilayah",
+      "Wilayah, pemerintah dan pengakuan secara de facto",
+      "Rakyat, pemerintah dan pengakuan secara de facto",
+      "Rakyat, wilayah dan pemerintah yang berdaulat",
+      "Rakyat, warga negara dan pemerintah yang berdaulat"
+    ],
+    kunci: 3,
+    info: "Unsur konstitutif (pokok) menurut Oppenheim Lauterpacht: rakyat, wilayah, dan pemerintah yang berdaulat. Pengakuan negara lain adalah unsur deklaratif."
+  },
+  {
+    tanya: "Wilayah yang dianggap sebagai ekstrateritorial adalah...",
+    opsi: [
+      "Wilayah lautan suatu negara",
+      "Lautan bebas yang ada pemiliknya",
+      "Tempat tinggal suatu masyarakat",
+      "Lautan milik bersama masyarakat dunia",
+      "Tempat bekerja perwakilan suatu negara"
+    ],
+    kunci: 4,
+    info: "Daerah ekstrateritorial adalah wilayah tempat berlakunya kekuasaan suatu negara di luar batas wilayah teritorialnya, seperti kantor kedutaan/perwakilan negara."
+  },
+  {
+    tanya: "Perbedaan bentuk negara kesatuan dengan negara serikat terletak pada...",
+    opsi: [
+      "Jabatan kepala negara",
+      "Sistem pemerintahannya",
+      "Jumlah UUD yang dimiliki",
+      "Hak untuk mengatur daerahnya (ke dalam)",
+      "Kedaulatan keluar dipegang oleh pemerintah pusat"
+    ],
+    kunci: 3,
+    info: "Di negara kesatuan, kekuasaan mengatur seluruh daerah ada di tangan pemerintah pusat. Di negara serikat, negara bagian bebas melakukan tindakan ke dalam selama tidak bertentangan dengan konstitusi federal."
+  },
+  {
+    tanya: "Pengakuan de jure berarti pengakuan negara lain terhadap negara Indonesia secara resmi menurut hukum, misalnya...",
+    opsi: [
+      "17 Agustus 1945, terbentuknya negara Indonesia",
+      "10 Juli 1947, pengakuan kedaulatan Republik Indonesia oleh Mesir",
+      "10 Juli 1947, terbentuknya negara Republik Indonesia Serikat oleh Belanda",
+      "27 Desember 1949, pengakuan kedaulatan Republik Indonesia oleh Belanda",
+      "10 Agustus 1945, pengakuan kedaulatan Republik Indonesia oleh Arab Saudi"
+    ],
+    kunci: 3,
+    info: "Pengakuan de jure adalah pengakuan tingkat tertinggi secara formal menurut hukum internasional, contohnya pengakuan kedaulatan RI oleh Belanda pada 27 Desember 1949."
+  },
+  {
+    tanya: "Menurut Aristoteles pengertian politik adalah...",
+    opsi: [
+      "Upaya untuk memperoleh sesuatu yang dikehendaki",
+      "Pembuatan kebijaksanaan umum untuk masyarakat",
+      "Kemahiran dalam bidang kenegaraan",
+      "Pengambilan keputusan",
+      "Meliputi seni dan ilmu"
+    ],
+    kunci: 1,
+    info: "Menurut Aristoteles, setiap polis atau negara adalah asosiasi yang berkaitan dengan pembuatan kebijaksanaan umum untuk masyarakat."
+  },
+  {
+    tanya: "Alasan pemerintah pusat memberi kekuasaan kepada daerah dengan asas tugas pembantuan adalah...",
+    opsi: [
+      "Agar daerah turut serta membantu tugas pemerintah pusat",
+      "Pemerintah pusat tidak dapat menyelesaikan semua urusan daerah",
+      "Pemerintah daerah lebih berhasil melaksanakan pembangunan daerahnya",
+      "Pemerintah pusat kurang dapat bertanggung jawab atas daerahnya",
+      "Pemerintah daerah lebih bertanggung jawab atas daerahnya"
+    ],
+    kunci: 1,
+    info: "Tugas pembantuan diberikan kepada pemerintah daerah karena pemerintah pusat memiliki keterbatasan dalam menyelesaikan seluruh urusannya di daerah."
+  },
+  {
+    tanya: "Perhatikan beberapa hukum berikut ini: (1) hukum pidana, (2) hukum perorangan, (3) hukum adat, (4) hukum keluarga, (5) hukum waris, (6) hukum Tata Negara. Dari jenis-jenis hukum di atas, yang termasuk hukum perdata adalah nomor...",
+    opsi: [
+      "1, 3 dan 5",
+      "1, 4 dan 5",
+      "2, 4 dan 5",
+      "2, 3 dan 6",
+      "3, 5 dan 6"
+    ],
+    kunci: 2,
+    info: "Hukum perdata meliputi: hukum perorangan (2), hukum keluarga (4), hukum waris (5), dan hukum kekayaan."
+  },
+  {
+    tanya: "Pengadilan tingkat pertama bagi rakyat untuk mendapatkan keadilan adalah Pengadilan Negeri, sedangkan Pengadilan Tinggi dan Mahkamah Agung berfungsi sebagai...",
+    opsi: [
+      "Peradilan istimewa",
+      "Peradilan KKN",
+      "Peradilan perkara berat dan lebih berat",
+      "Peradilan banding dan kasasi",
+      "Peradilan khusus"
+    ],
+    kunci: 3,
+    info: "Pengadilan Tinggi berfungsi sebagai pengadilan banding, sedangkan Mahkamah Agung berfungsi sebagai pengadilan kasasi."
+  },
+  {
+    tanya: "Politik luar negeri Indonesia bersifat bebas aktif, artinya...",
+    opsi: [
+      "Tegas menentukan sikap dalam pergaulan internasional dan regional",
+      "Ikut menciptakan perdamaian dunia dalam pergaulan internasional",
+      "Ikut serta menciptakan ketertiban dunia dan tidak memihak",
+      "Bebas dalam pergaulan internasional dan ikut mewujudkan perdamaian dunia",
+      "Bersikap aktif reaktif dalam pergaulan internasional dan tidak memihak"
+    ],
+    kunci: 2,
+    info: "Bebas berarti tidak memihak dan bebas menentukan sikap terhadap masalah internasional; aktif berarti ikut serta menciptakan ketertiban dan perdamaian dunia."
+  },
+  {
+    tanya: "Yang mendorong berdirinya Perserikatan Bangsa-Bangsa (PBB) adalah...",
+    opsi: [
+      "Munculnya konflik-konflik yang berskala multilateral",
+      "Tidak adanya institusi yang berfungsi sebagai mediator",
+      "Ekspansi militer yang semakin meluas dan melibatkan banyak negara",
+      "Gagalnya pertemuan Presiden Wilson dengan Mussolini dari Italia",
+      "Gagalnya Liga Bangsa-Bangsa dalam menciptakan perdamaian dan keamanan dunia"
+    ],
+    kunci: 4,
+    info: "Berdirinya PBB didorong oleh kegagalan Liga Bangsa-Bangsa (LBB) menjaga perdamaian dunia, terbukti dari pecahnya Perang Dunia II."
+  },
+  {
+    tanya: "Istilah negara hukum yang merupakan isi pokok Demokrasi Pancasila tercantum dalam...",
+    opsi: [
+      "Pasal 1 ayat (3) UUD 1945 yang diamandemen",
+      "Pembukaan UUD 1945",
+      "Batang tubuh UUD 1945",
+      "Pasal 27 ayat (1) UUD 1945",
+      "Pembukaan UUD 1945 alinea keempat"
+    ],
+    kunci: 0,
+    info: "Pasal 1 ayat (3) UUD 1945 hasil amandemen berbunyi: 'Negara Indonesia adalah negara hukum'."
+  },
+  {
+    tanya: "Berdasarkan aturan peralihan pasal 3 UUD 1945 untuk pertama kali Presiden dan Wakil Presiden dipilih oleh...",
+    opsi: [
+      "BPUPKI",
+      "PPKI",
+      "KNIP",
+      "BPKNIP",
+      "BP MPR"
+    ],
+    kunci: 1,
+    info: "Pada sidang PPKI tanggal 18 Agustus 1945, Ir. Soekarno dan Drs. Moh. Hatta dipilih sebagai Presiden dan Wakil Presiden pertama secara aklamasi atas usulan Otto Iskandardinata."
+  },
+  {
+    tanya: "Salah satu prinsip Demokrasi Pancasila adalah...",
+    opsi: [
+      "Perlindungan terhadap hak asasi manusia",
+      "Menonjolkan hak asasi manusia",
+      "Mengutamakan kebebasan perseorangan",
+      "Menganut asas individualistis",
+      "Merupakan khas orang timur"
+    ],
+    kunci: 0,
+    info: "Prinsip Demokrasi Pancasila meliputi kedaulatan rakyat, perwujudannya dalam badan perwakilan, musyawarah mufakat, serta perlindungan terhadap HAM."
+  },
+  {
+    tanya: "Salah satu unsur yang membedakan bentuk pemerintahan Kerajaan dengan Republik adalah...",
+    opsi: [
+      "Jumlah orang yang memegang kekuasaan",
+      "Gaya kekuasaan yang dilaksanakan",
+      "Tujuan kekuasaan yang dilaksanakan pemerintah",
+      "Usaha-usaha untuk mencapai tujuan negara",
+      "Pengangkatan masa jabatan kepala negara"
+    ],
+    kunci: 4,
+    info: "Kerajaan dipimpin raja berdasarkan hak waris untuk seumur hidup, sedangkan Republik dipimpin kepala negara yang dipilih rakyat untuk jangka waktu tertentu."
+  },
+  {
+    tanya: "Peristiwa ketatanegaraan yang sangat penting bagi bangsa Indonesia pada saat sekitar peristiwa proklamasi adalah...",
+    opsi: [
+      "Pembentukan kabinet yang pertama",
+      "Penetapan sistem multi partai",
+      "Pembentukan KNIP sebagai pengganti MPR",
+      "Penetapan Pancasila sebagai pandangan hidup bangsa",
+      "Penetapan UUD 1945"
+    ],
+    kunci: 4,
+    info: "Pada 18 Agustus 1945, PPKI mengesahkan dan menetapkan UUD 1945 sebagai konstitusi pertama RI."
+  },
+  {
+    tanya: "Alat perlengkapan Perserikatan Bangsa-Bangsa (PBB) yang bertugas mengatur organisasi dan administrasi PBB adalah...",
+    opsi: [
+      "Dewan Ekonomi dan Sosial",
+      "Majelis Umum",
+      "Sekretariat Jenderal",
+      "Tata Usaha Negara / Bangsa-Bangsa",
+      "Dewan Perwakilan Negara"
+    ],
+    kunci: 2,
+    info: "Sekretariat Jenderal bertugas mengurus masalah keadministrasian organisasi PBB dan membuat laporan tahunan kepada Majelis Umum."
+  },
+  {
+    tanya: "Asas Ius Sanguinis merupakan asas yang digunakan suatu negara untuk menentukan kewarganegaraan seseorang yang berdasarkan atas...",
+    opsi: [
+      "Sejarah hidupnya",
+      "Tempat kelahirannya",
+      "Asal-usul kejadiannya",
+      "Agama yang dianutnya",
+      "Asal-usul keturunannya"
+    ],
+    kunci: 4,
+    info: "Trik ingat: Ius Sanguinis = berdasarkan keturunan (darah). Ius Soli = berdasarkan wilayah/tempat kelahiran."
+  },
+  {
+    tanya: "Politik luar negeri Indonesia berlandaskan pada Pembukaan UUD 1945 alinea...",
+    opsi: [
+      "Pertama",
+      "Kedua",
+      "Ketiga",
+      "Keempat",
+      "Pertama dan keempat"
+    ],
+    kunci: 4,
+    info: "Tujuan politik luar negeri Indonesia tercantum dalam Pembukaan UUD 1945 alinea pertama dan keempat."
+  },
+  {
+    tanya: "Perhatikan tahapan perjanjian internasional berikut: (1) Negotiatif, (2) Clarification, (3) Signature, (4) Lobbying, (5) Ratification. Tahapan yang benar dalam membuat perjanjian internasional adalah nomor...",
+    opsi: [
+      "1, 2 dan 3",
+      "1, 3 dan 5",
+      "2, 3 dan 4",
+      "2, 4 dan 5",
+      "3, 4 dan 5"
+    ],
+    kunci: 1,
+    info: "3 prosedur perjanjian internasional: Perundingan (negotiation), Penandatanganan (signature), dan Pengesahan (ratification)."
+  }
+],
+
+  "Pembukaan & Bab I (Pasal 1)": [
+    {
+      tanya: "Dalam Pembukaan UUD 1945 alinea keempat, tujuan negara Indonesia yang mencakup 'ikut melaksanakan ketertiban dunia' berdasarkan pada...",
+      opsi: [
+        "Kemerdekaan, perdamaian abadi, dan keadilan sosial",
+        "Persatuan, kedaulatan rakyat, dan kemakmuran",
+        "Demokrasi, hak asasi manusia, dan kesejahteraan",
+        "Perikemanusiaan, perikeadilan, dan kebebasan"
+      ],
+      kunci: 0,
+      info: "Pembukaan alinea 4: '...berdasarkan kemerdekaan, perdamaian abadi dan keadilan sosial'."
+    },
+    {
+      tanya: "Pasal 1 ayat (1), (2), dan (3) UUD 1945 secara berurutan menegaskan bahwa Indonesia adalah...",
+      opsi: [
+        "Negara Kesatuan Republik, kedaulatan di tangan rakyat menurut UUD, dan negara hukum",
+        "Negara Federal, kedaulatan di tangan MPR, dan negara demokrasi",
+        "Negara Kesatuan, kedaulatan di tangan Presiden, dan negara kesejahteraan",
+        "Negara Serikat, kedaulatan di tangan rakyat, dan negara hukum"
+      ],
+      kunci: 0,
+      info: "Pasal 1: (1) Kesatuan berbentuk Republik, (2) Kedaulatan rakyat menurut UUD, (3) Negara hukum."
+    }
+  ],
+
+  "Bab II (MPR - Pasal 2 s.d. 3)": [
+    {
+      tanya: "Menurut Pasal 2 UUD 1945, keanggotaan MPR terdiri atas anggota DPR dan DPD, bersidang sedikitnya sekali dalam 5 tahun, dan keputusannya ditetapkan dengan...",
+      opsi: ["Keputusan Presiden", "Suara yang terbanyak", "Persetujuan MA", "Musyawarah mutlak"],
+      kunci: 1,
+      info: "Pasal 2 ayat (3): Segala keputusan MPR ditetapkan dengan suara yang terbanyak."
+    },
+    {
+      tanya: "Kewenangan MPR yang diatur dalam Pasal 3 UUD 1945 adalah mengubah dan menetapkan UUD, melantik Presiden/Wapres, serta...",
+      opsi: [
+        "Menetapkan Garis Besar Haluan Negara (GBHN)",
+        "Memberhentikan Presiden dan/atau Wakil Presiden dalam masa jabatannya menurut UUD",
+        "Membubarkan partai politik",
+        "Mengesahkan Undang-Undang APBN"
+      ],
+      kunci: 1,
+      info: "Pasal 3 ayat (3): MPR hanya dapat memberhentikan Presiden dan/atau Wapres menurut UUD."
+    }
+  ],
+
+  "Bab III (Kekuasaan Pemerintahan Negara - Pasal 4 s.d. 16)": [
+    {
+      tanya: "Menurut Pasal 4 ayat (1) dan (2) UUD 1945, pemegang kekuasaan pemerintahan menurut UUD adalah..., yang dalam melakukan kewajibannya dibantu oleh...",
+      opsi: [
+        "MPR ; seorang Perdana Menteri",
+        "Presiden ; satu orang Wakil Presiden",
+        "Presiden ; Ketua DPR",
+        "DPR ; Presiden"
+      ],
+      kunci: 1,
+      info: "Pasal 4: Presiden memegang kekuasaan pemerintahan dibantu oleh satu orang Wakil Presiden."
+    },
+    {
+      tanya: "Berdasarkan Pasal 5 ayat (1) dan (2) UUD 1945, Presiden berhak mengajukan RUU kepada DPR serta berhak menetapkan...",
+      opsi: ["Undang-Undang", "Ketetapan MPR", "Peraturan Pemerintah (PP)", "Peraturan Daerah"],
+      kunci: 2,
+      info: "Pasal 5 ayat (2): Presiden menetapkan peraturan pemerintah untuk menjalankan undang-undang sebagaimana mestinya."
+    },
+    {
+      tanya: "Menurut Pasal 6 ayat (1) UUD 1945, syarat calon Presiden dan Wakil Presiden adalah WNI sejak kelahirannya, tidak pernah menerima kewarganegaraan lain atas kehendak sendiri, tidak pernah mengkhianati negara, serta...",
+      opsi: [
+        "Berusia minimal 50 tahun",
+        "Mampu secara rohani dan jasmani untuk melaksanakan tugas dan kewajiban",
+        "Pernah menjabat sebagai menteri",
+        "Berasal dari partai pemenang pemilu"
+      ],
+      kunci: 1,
+      info: "Pasal 6 ayat (1): Syarat rohani dan jasmani untuk melaksanakan tugas dan kewajiban."
+    },
+    {
+      tanya: "Menurut Pasal 6A ayat (3) UUD 1945, pasangan calon Presiden dan Wapres menang satu putaran jika memperoleh suara...",
+      opsi: [
+        ">50% suara nasional dan min. 20% di lebih dari setengah jumlah provinsi",
+        ">50% suara nasional tanpa syarat sebaran provinsi",
+        "Minimal 60% suara nasional",
+        "Minimal 2/3 suara sah nasional"
+      ],
+      kunci: 0,
+      info: "Pasal 6A ayat (3): >50% + min. 20% di setiap provinsi yang tersebar di >1/2 jumlah provinsi."
+    },
+    {
+      tanya: "Menurut Pasal 7 UUD 1945, masa jabatan Presiden dan Wakil Presiden adalah 5 tahun dan sesudahnya dapat dipilih kembali dalam jabatan yang sama hanya untuk...",
+      opsi: ["Satu kali masa jabatan", "Dua kali masa jabatan", "Tiga kali masa jabatan", "Tidak dapat dipilih kembali"],
+      kunci: 0,
+      info: "Pasal 7 hasil Perubahan Pertama (1999): maksimal 2 periode."
+    },
+    {
+      tanya: "Menurut Pasal 7A UUD 1945, alasan DPR dapat mengusulkan pemberhentian Presiden/Wapres kepada MPR adalah apabila terbukti melakukan pelanggaran hukum berupa pengkhianatan terhadap negara, korupsi, penyuapan, tindak pidana berat lainnya, perbuatan tercela, atau...",
+      opsi: [
+        "Tidak mampu memimpin rapat kabinet",
+        "Tidak lagi memenuhi syarat sebagai Presiden dan/atau Wakil Presiden",
+        "Menolak menandatangani RUU dari DPR",
+        "Ditolak oleh lebih dari setengah gubernur"
+      ],
+      kunci: 1,
+      info: "Pasal 7A: pelanggaran hukum berat atau tidak lagi memenuhi syarat."
+    },
+    {
+      tanya: "Berdasarkan Pasal 7B UUD 1945, batas waktu MK memeriksa pendapat DPR adalah paling lama... dan batas waktu MPR bersidang paling lambat...",
+      opsi: ["30 hari ; 60 hari", "60 hari ; 30 hari", "90 hari ; 30 hari", "90 hari ; 60 hari"],
+      kunci: 2,
+      info: "Pasal 7B: MK maks. 90 hari, MPR sidang maks. 30 hari."
+    },
+    {
+      tanya: "Pasal 7C UUD 1945 menyatakan secara tegas bahwa Presiden tidak dapat...",
+      opsi: [
+        "Memberhentikan menteri negara",
+        "Membekukan dan/atau membubarkan Dewan Perwakilan Rakyat",
+        "Mengajukan Rancangan APBN",
+        "Menyatakan keadaan bahaya"
+      ],
+      kunci: 1,
+      info: "Pasal 7C: Presiden tidak dapat membekukan dan/atau membubarkan DPR."
+    },
+    {
+      tanya: "Menurut Pasal 8 ayat (3) UUD 1945, jika Presiden dan Wakil Presiden mangkat, berhenti, atau diberhentikan secara bersamaan, maka Pelaksana Tugas Kepresidenan adalah...",
+      opsi: [
+        "Ketua MPR, Ketua DPR, dan Ketua MA",
+        "Menteri Luar Negeri, Menteri Dalam Negeri, dan Menteri Pertahanan secara bersama-sama",
+        "Menteri Keuangan, Menko Polhukam, dan Panglima TNI",
+        "Ketua MK dan Jaksa Agung"
+      ],
+      kunci: 1,
+      info: "Pasal 8 ayat (3): Triumvirat Menlu, Mendagri, dan Menhan."
+    },
+    {
+      tanya: "Menurut Pasal 9 ayat (2) UUD 1945, apabila MPR atau DPR tidak dapat mengadakan sidang, Presiden dan Wapres bersumpah/berjanji di hadapan pimpinan MPR dengan disaksikan oleh...",
+      opsi: ["Pimpinan MK", "Pimpinan MA", "Pimpinan KY", "Ketua BPK"],
+      kunci: 1,
+      info: "Pasal 9 ayat (2): disaksikan oleh Pimpinan Mahkamah Agung."
+    },
+    {
+      tanya: "Bunyi Pasal 10 UUD 1945 menegaskan bahwa Presiden memegang kekuasaan yang tertinggi atas...",
+      opsi: ["Kepolisian Negara RI", "Angkatan Darat, Angkatan Laut, dan Angkatan Udara", "MPR dan DPR", "Mahkamah Agung"],
+      kunci: 1,
+      info: "Pasal 10: Presiden pemegang kekuasaan tertinggi atas AD, AL, dan AU."
+    },
+    {
+      tanya: "Menurut Pasal 11 ayat (1) UUD 1945, Presiden menyatakan perang, membuat perdamaian, dan perjanjian dengan negara lain dengan persetujuan...",
+      opsi: ["MPR", "DPR", "DPD", "MA"],
+      kunci: 1,
+      info: "Pasal 11 ayat (1): dengan persetujuan DPR."
+    },
+    {
+      tanya: "Menurut Pasal 12 UUD 1945, siapakah yang berwenang menyatakan keadaan bahaya?",
+      opsi: ["Panglima TNI", "Kapolri", "Presiden", "Ketua MPR"],
+      kunci: 2,
+      info: "Pasal 12: Presiden menyatakan keadaan bahaya."
+    },
+    {
+      tanya: "Menurut Pasal 13 UUD 1945, dalam mengangkat duta dan menerima penempatan duta negara lain, Presiden memperhatikan pertimbangan...",
+      opsi: ["MPR", "DPR", "DPD", "MA"],
+      kunci: 1,
+      info: "Pasal 13: memperhatikan pertimbangan DPR."
+    },
+    {
+      tanya: "Menurut Pasal 14 UUD 1945, grasi dan rehabilitasi diberikan Presiden dengan pertimbangan..., sedangkan amnesti dan abolisi dengan pertimbangan...",
+      opsi: ["DPR ; MA", "MA ; DPR", "MK ; DPR", "MA ; DPD"],
+      kunci: 1,
+      info: "GR = MA (Grasi & Rehabilitasi); AA = DPR (Amnesti & Abolisi)."
+    },
+    {
+      tanya: "Pasal 15 UUD 1945 mengatur kewenangan Presiden dalam memberi...",
+      opsi: [
+        "Grasi dan rehabilitasi",
+        "Gelar, tanda jasa, dan lain-lain tanda kehormatan yang diatur UU",
+        "Izin pembentukan partai politik",
+        "Suaka politik kepada warga asing"
+      ],
+      kunci: 1,
+      info: "Pasal 15: gelar, tanda jasa, dan tanda kehormatan lainnya."
+    },
+    {
+      tanya: "Pasal 16 UUD 1945 mengatur kewenangan Presiden membentuk suatu dewan pertimbangan yang bertugas memberikan...",
+      opsi: [
+        "Putusan hukum tertinggi",
+        "Nasihat dan pertimbangan kepada Presiden",
+        "Pengawasan keuangan negara",
+        "Pengesahan rancangan undang-undang"
+      ],
+      kunci: 1,
+      info: "Pasal 16: Dewan Pertimbangan Presiden (Wantimpres)."
+    }
+  ],
+
+  "Bab V & VI (Kementerian & Pemda - Pasal 17 s.d. 18B)": [
+    {
+      tanya: "Menurut Pasal 17 ayat (2) dan (4) UUD 1945, menteri negara diangkat dan diberhentikan oleh Presiden, sedangkan pembentukan, pengubahan, dan pembubaran kementerian negara diatur dalam...",
+      opsi: ["Peraturan Presiden", "Undang-Undang", "Ketetapan MPR", "Keputusan Presiden"],
+      kunci: 1,
+      info: "Pasal 17 ayat (4): diatur dalam undang-undang."
+    },
+    {
+      tanya: "Menurut Pasal 18 ayat (2) UUD 1945, pemerintahan daerah provinsi, kabupaten, dan kota mengatur dan mengurus sendiri urusan pemerintahan menurut asas...",
+      opsi: ["Dekonsentrasi dan sentralisasi", "Otonomi dan tugas pembantuan", "Federalisme", "Sentralisasi penuh"],
+      kunci: 1,
+      info: "Pasal 18 ayat (2): asas otonomi dan tugas pembantuan."
+    },
+    {
+      tanya: "Pasal 18A ayat (2) UUD 1945 mengatur bahwa hubungan keuangan, pelayanan umum, dan pemanfaatan SDA antara pusat dan daerah diatur secara...",
+      opsi: ["Tersentralisasi", "Adil dan selaras berdasarkan undang-undang", "Sama rata tanpa perbedaan", "Menyesuaikan keinginan gubernur"],
+      kunci: 1,
+      info: "Pasal 18A ayat (2): adil dan selaras berdasarkan undang-undang."
+    },
+    {
+      tanya: "Pasal 18B ayat (1) dan (2) UUD 1945 menegaskan pengakuan dan penghormatan negara terhadap...",
+      opsi: [
+        "Pemerintahan daerah khusus/istimewa dan kesatuan masyarakat hukum adat",
+        "Otonomi desa adat dan kerajaan lokal",
+        "Partai politik lokal di seluruh provinsi",
+        "Batas wilayah laut internasional"
+      ],
+      kunci: 0,
+      info: "Pasal 18B: (1) daerah khusus/istimewa; (2) kesatuan masyarakat hukum adat."
+    }
+  ],
+
+  "Bab VII (DPR - Pasal 19 s.d. 22B)": [
+    {
+      tanya: "Menurut Pasal 19 ayat (3) UUD 1945, Dewan Perwakilan Rakyat bersidang sedikitnya...",
+      opsi: ["Sekali dalam lima tahun", "Sekali dalam setahun", "Dua kali dalam setahun", "Setiap tiga bulan sekali"],
+      kunci: 1,
+      info: "Pasal 19 ayat (3): DPR bersidang sedikitnya sekali dalam setahun."
+    },
+    {
+      tanya: "Menurut Pasal 20 ayat (5) UUD 1945, RUU yang sudah disetujui bersama namun tidak disahkan Presiden akan otomatis sah menjadi UU setelah...",
+      opsi: ["14 hari", "30 hari", "60 hari", "90 hari"],
+      kunci: 1,
+      info: "Pasal 20 ayat (5): dalam waktu 30 hari semenjak disetujui bersama."
+    },
+    {
+      tanya: "Pasal 20A ayat (1) menyebutkan tiga fungsi DPR, yaitu...",
+      opsi: [
+        "Legislasi, anggaran, dan pengawasan",
+        "Legislasi, peradilan, dan anggaran",
+        "Eksekusi, yudikasi, dan pengawasan",
+        "Anggaran, konsultasi, dan pengawasan"
+      ],
+      kunci: 0,
+      info: "Pasal 20A ayat (1): legislasi, anggaran, pengawasan."
+    },
+    {
+      tanya: "Bunyi Pasal 21 UUD 1945 memberikan hak kepada anggota DPR untuk...",
+      opsi: [
+        "Membubarkan kabinet",
+        "Mengajukan usul rancangan undang-undang",
+        "Mengangkat menteri negara",
+        "Menguji UU terhadap UUD"
+      ],
+      kunci: 1,
+      info: "Pasal 21: Anggota DPR berhak mengajukan usul rancangan undang-undang."
+    },
+    {
+      tanya: "Menurut Pasal 22 ayat (1) UUD 1945, dalam hal ihwal kegentingan yang memaksa, Presiden berhak menetapkan...",
+      opsi: [
+        "Peraturan Pemerintah sebagai pengganti undang-undang (Perpu)",
+        "Undang-Undang Darurat",
+        "Ketetapan MPR Sementara",
+        "Keputusan Presiden Mutlak"
+      ],
+      kunci: 0,
+      info: "Pasal 22: Perpu wajib mendapat persetujuan DPR pada persidangan berikut."
+    },
+    {
+      tanya: "Pasal 22A UUD 1945 menyatakan bahwa ketentuan lebih lanjut tentang tata cara pembentukan undang-undang diatur dengan...",
+      opsi: ["Peraturan DPR", "Peraturan Presiden", "Undang-Undang", "Ketetapan MPR"],
+      kunci: 2,
+      info: "Pasal 22A: diatur dengan undang-undang."
+    },
+    {
+      tanya: "Pasal 22B UUD 1945 mengatur bahwa anggota DPR dapat diberhentikan dari jabatannya, yang syarat dan tata caranya diatur dalam...",
+      opsi: ["Keputusan Presiden", "Undang-Undang", "Tata Tertib MPR", "Putusan MK"],
+      kunci: 1,
+      info: "Pasal 22B: syarat dan tata cara pemberhentian anggota DPR diatur dalam UU."
+    }
+  ],
+
+  "Bab VIIA & VIIB (DPD & Pemilu - Pasal 22C s.d. 22E)": [
+    {
+      tanya: "Menurut Pasal 22C ayat (2) UUD 1945, jumlah seluruh anggota DPD tidak boleh lebih dari...",
+      opsi: ["1/2 jumlah anggota DPR", "1/3 jumlah anggota DPR", "1/4 jumlah anggota DPR", "2/3 jumlah anggota DPR"],
+      kunci: 1,
+      info: "Pasal 22C ayat (2): tidak lebih dari 1/3 jumlah anggota DPR."
+    },
+    {
+      tanya: "Menurut Pasal 22D ayat (2) UUD 1945, DPD memberikan pertimbangan kepada DPR atas RUU APBN dan RUU yang berkaitan dengan...",
+      opsi: [
+        "Pertahanan, keamanan, dan luar negeri",
+        "Pajak, pendidikan, dan agama",
+        "Hukum pidana dan peradilan",
+        "Perbankan dan mata uang"
+      ],
+      kunci: 1,
+      info: "Pasal 22D ayat (2): pertimbangan atas APBN, pajak, pendidikan, dan agama."
+    },
+    {
+      tanya: "Menurut Pasal 22E ayat (4) dan (5) UUD 1945, peserta pemilu DPD adalah..., dan pemilu diselenggarakan oleh KPU yang bersifat...",
+      opsi: [
+        "Partai politik ; sementara dan politis",
+        "Perseorangan ; nasional, tetap, dan mandiri",
+        "Utusan golongan ; independen dan daerah",
+        "Perseorangan ; di bawah Presiden"
+      ],
+      kunci: 1,
+      info: "Pasal 22E: Peserta DPD = perseorangan; KPU = nasional, tetap, mandiri."
+    }
+  ],
+
+  "Bab VIII & VIIIA (Keuangan & BPK - Pasal 23 s.d. 23G)": [
+    {
+      tanya: "Menurut Pasal 23 ayat (3) UUD 1945, apabila DPR tidak menyetujui rancangan APBN yang diusulkan Presiden, maka pemerintah...",
+      opsi: [
+        "Mengeluarkan Perpu APBN",
+        "Menjalankan APBN tahun yang lalu",
+        "Membekukan belanja negara",
+        "Mengajukan banding ke MK"
+      ],
+      kunci: 1,
+      info: "Pasal 23 ayat (3): menjalankan APBN tahun yang lalu."
+    },
+    {
+      tanya: "Pasal 23A UUD 1945 menegaskan bahwa pajak dan pungutan lain yang bersifat memaksa untuk keperluan negara diatur dengan...",
+      opsi: ["Peraturan Presiden", "Peraturan Menteri Keuangan", "Undang-Undang", "Keputusan Presiden"],
+      kunci: 2,
+      info: "Pasal 23A: pajak & pungutan memaksa diatur dengan UU."
+    },
+    {
+      tanya: "Pasal 23B UUD 1945 mengatur tentang...",
+      opsi: ["Bank sentral", "Macam dan harga mata uang", "Pajak negara", "Pemeriksaan keuangan"],
+      kunci: 1,
+      info: "Pasal 23B: Macam dan harga mata uang ditetapkan dengan UU."
+    },
+    {
+      tanya: "Pasal 23C UUD 1945 menyatakan bahwa hal-hal lain mengenai keuangan negara diatur dengan...",
+      opsi: ["Undang-Undang", "Peraturan Pemerintah", "Ketetapan MPR", "Peraturan Bank Indonesia"],
+      kunci: 0,
+      info: "Pasal 23C: hal-hal lain mengenai keuangan negara diatur dengan UU."
+    },
+    {
+      tanya: "Pasal 23D UUD 1945 menegaskan bahwa negara memiliki suatu...",
+      opsi: ["Lembaga penjamin simpanan", "Bank sentral", "Dewan ekonomi nasional", "Kementerian investasi"],
+      kunci: 1,
+      info: "Pasal 23D: negara memiliki suatu bank sentral."
+    },
+    {
+      tanya: "Menurut Pasal 23E ayat (2) UUD 1945, hasil pemeriksaan keuangan negara oleh BPK diserahkan kepada...",
+      opsi: [
+        "Presiden dan Menteri Keuangan",
+        "DPR, DPD, dan DPRD sesuai kewenangannya",
+        "MA dan MK",
+        "KPK dan Kejaksaan Agung"
+      ],
+      kunci: 1,
+      info: "Pasal 23E ayat (2): diserahkan kepada DPR, DPD, dan DPRD."
+    },
+    {
+      tanya: "Menurut Pasal 23F ayat (1) UUD 1945, anggota BPK dipilih oleh... dengan memperhatikan pertimbangan... dan diresmikan oleh...",
+      opsi: ["DPR ; DPD ; Presiden", "MPR ; DPR ; Presiden", "Presiden ; DPR ; MA", "DPD ; DPR ; Presiden"],
+      kunci: 0,
+      info: "Pasal 23F ayat (1): dipilih DPR -> pertimbangan DPD -> diresmikan Presiden."
+    },
+    {
+      tanya: "Menurut Pasal 23G ayat (1) UUD 1945, BPK berkedudukan di ibukota negara dan memiliki perwakilan di...",
+      opsi: ["Setiap kabupaten/kota", "Setiap provinsi", "Setiap pulau besar", "Ibukota negara saja"],
+      kunci: 1,
+      info: "Pasal 23G ayat (1): memiliki perwakilan di setiap provinsi."
+    }
+  ],
+
+  "Bab IX & IXA (Kekuasaan Kehakiman & Wilayah - Pasal 24 s.d. 25A)": [
+    {
+      tanya: "Menurut Pasal 24 ayat (2) UUD 1945, kekuasaan kehakiman dilaksanakan oleh MA beserta badan peradilan di bawahnya (umum, agama, militer, TUN) dan oleh sebuah...",
+      opsi: ["Komisi Yudisial", "Mahkamah Konstitusi", "Kejaksaan Agung", "Pengadilan Tinggi"],
+      kunci: 1,
+      info: "Pasal 24 ayat (2): pelaksana kekuasaan kehakiman = MA dan MK."
+    },
+    {
+      tanya: "Menurut Pasal 24A ayat (1) UUD 1945, Mahkamah Agung berwenang mengadili pada tingkat kasasi dan menguji...",
+      opsi: [
+        "Undang-undang terhadap UUD",
+        "Peraturan perundang-undangan di bawah UU terhadap UU",
+        "Sengketa hasil pemilu",
+        "Pembubaran partai politik"
+      ],
+      kunci: 1,
+      info: "Pasal 24A ayat (1): MA uji aturan di bawah UU terhadap UU."
+    },
+    {
+      tanya: "Menurut Pasal 24B ayat (1) UUD 1945, Komisi Yudisial berwenang mengusulkan pengangkatan hakim agung serta menjaga kehormatan, keluhuran martabat, dan...",
+      opsi: ["Keuangan pengadilan", "Perilaku hakim", "Penyusunan RUU", "Kemandirian jaksa"],
+      kunci: 1,
+      info: "Pasal 24B ayat (1): menjaga kehormatan, keluhuran martabat, serta perilaku hakim."
+    },
+    {
+      tanya: "Menurut Pasal 24C ayat (3) UUD 1945, MK mempunyai 9 hakim konstitusi yang diajukan masing-masing 3 orang oleh...",
+      opsi: ["MA, DPR, dan Presiden", "MA, KY, dan DPR", "DPR, DPD, dan Presiden", "KY, DPR, dan Presiden"],
+      kunci: 0,
+      info: "Pasal 24C ayat (3): 3 MA + 3 DPR + 3 Presiden."
+    },
+    {
+      tanya: "Menurut Pasal 25 UUD 1945, syarat-syarat untuk menjadi dan diberhentikan sebagai hakim ditetapkan dengan...",
+      opsi: ["Peraturan MA", "Undang-Undang", "Keputusan Presiden", "Peraturan KY"],
+      kunci: 1,
+      info: "Pasal 25: ditetapkan dengan undang-undang."
+    },
+    {
+      tanya: "Menurut Pasal 25A UUD 1945, NKRI adalah sebuah negara kepulauan yang berciri...",
+      opsi: ["Maritim", "Nusantara", "Bahari", "Agraris"],
+      kunci: 1,
+      info: "Pasal 25A (Bab IXA Wilayah Negara): berciri Nusantara."
+    }
+  ],
+
+  "Bab X & XA (Warga Negara & HAM - Pasal 26 s.d. 28J)": [
+    {
+      tanya: "Menurut Pasal 26 ayat (2) UUD 1945, yang disebut penduduk ialah...",
+      opsi: [
+        "Hanya orang-orang bangsa Indonesia asli",
+        "WNI dan orang asing yang bertempat tinggal di Indonesia",
+        "Semua orang yang lahir di Indonesia",
+        "Orang asing pemegang visa wisata"
+      ],
+      kunci: 1,
+      info: "Pasal 26 ayat (2): Penduduk = WNI + orang asing yang bertempat tinggal di Indonesia."
+    },
+    {
+      tanya: "Pasal 27 ayat (1), (2), dan (3) UUD 1945 secara berurutan mengatur tentang...",
+      opsi: [
+        "Hukum & pemerintahan, pekerjaan & penghidupan layak, pembelaan negara",
+        "Pendidikan, kesehatan, dan agama",
+        "Berserikat, berkumpul, dan berpendapat",
+        "Perekonomian, pajak, dan mata uang"
+      ],
+      kunci: 0,
+      info: "Pasal 27: (1) Hukum & pemerintahan, (2) Pekerjaan layak, (3) Bela negara."
+    },
+    {
+      tanya: "Bunyi Pasal 28 UUD 1945 mengatur kemerdekaan berserikat dan berkumpul, serta mengeluarkan pikiran dengan...",
+      opsi: ["Lisan dan tulisan", "Media elektronik saja", "Aksi massa", "Surat terbuka"],
+      kunci: 0,
+      info: "Pasal 28: lisan dan tulisan dan sebagainya ditetapkan dengan UU."
+    },
+    {
+      tanya: "Pasal 28A UUD 1945 menjamin hak setiap orang untuk...",
+      opsi: ["Hidup serta mempertahankan hidup dan kehidupannya", "Mendapat pendidikan gratis", "Membentuk keluarga", "Berkomunikasi"],
+      kunci: 0,
+      info: "Pasal 28A: hak untuk hidup."
+    },
+    {
+      tanya: "Pasal 28B ayat (1) dan (2) UUD 1945 mengatur tentang...",
+      opsi: [
+        "Hak membentuk keluarga/keturunan dan hak anak",
+        "Hak mengembangkan diri dan iptek",
+        "Hak atas kepastian hukum",
+        "Hak atas lingkungan hidup sehat"
+      ],
+      kunci: 0,
+      info: "Pasal 28B: (1) keluarga & keturunan; (2) perlindungan anak."
+    },
+    {
+      tanya: "Pasal 28C ayat (1) UUD 1945 mengatur hak setiap orang untuk mengembangkan diri melalui pemenuhan kebutuhan dasar, pendidikan, serta manfaat dari...",
+      opsi: ["Iptek, seni, dan budaya", "Modal dan kredit bank", "Tanah dan properti", "Suaka politik"],
+      kunci: 0,
+      info: "Pasal 28C ayat (1): ilmu pengetahuan dan teknologi, seni dan budaya."
+    },
+    {
+      tanya: "Pasal 28D UUD 1945 mengatur hak atas kepastian hukum yang adil, imbalan kerja layak, kesempatan sama dalam pemerintahan, serta...",
+      opsi: ["Status kewarganegaraan", "Hak milik pribadi", "Jaminan sosial", "Kebebasan beragama"],
+      kunci: 0,
+      info: "Pasal 28D ayat (4): setiap orang berhak atas status kewarganegaraan."
+    },
+    {
+      tanya: "Pasal 28E UUD 1945 mengatur kebebasan memeluk agama, memilih pekerjaan/pendidikan/tempat tinggal, meyakini kepercayaan, serta kebebasan...",
+      opsi: ["Berserikat, berkumpul, dan mengeluarkan pendapat", "Mendapat suaka politik", "Menerima jaminan sosial", "Bebas dari penyiksaan"],
+      kunci: 0,
+      info: "Pasal 28E ayat (3): berserikat, berkumpul, dan mengeluarkan pendapat."
+    },
+    {
+      tanya: "Pasal 28F UUD 1945 menjamin hak setiap orang untuk...",
+      opsi: [
+        "Berkomunikasi dan memperoleh informasi",
+        "Membentuk keluarga",
+        "Mendapatkan lingkungan sehat",
+        "Hidup sejahtera lahir batin"
+      ],
+      kunci: 0,
+      info: "Pasal 28F: hak berkomunikasi dan memperoleh informasi."
+    },
+    {
+      tanya: "Pasal 28G ayat (2) UUD 1945 mengatur hak untuk bebas dari penyiksaan dan hak memperoleh...",
+      opsi: ["Pekerjaan layak", "Suaka politik dari negara lain", "Pendidikan dasar gratis", "Jaminan kesehatan"],
+      kunci: 1,
+      info: "Pasal 28G ayat (2): bebas penyiksaan & hak memperoleh suaka politik."
+    },
+    {
+      tanya: "Pasal 28H ayat (4) UUD 1945 menegaskan bahwa setiap orang berhak mempunyai hak milik pribadi dan hak milik tersebut...",
+      opsi: [
+        "Harus dibagi dengan negara",
+        "Tidak boleh diambil alih secara sewenang-wenang oleh siapa pun",
+        "Dibatasi maksimal 1 hektar",
+        "Wajib dijual kepada pemerintah"
+      ],
+      kunci: 1,
+      info: "Pasal 28H ayat (4): perlindungan hak milik pribadi."
+    },
+    {
+      tanya: "Pasal 28I ayat (1) UUD 1945 mengatur 7 hak asasi manusia yang tidak dapat dikurangi dalam keadaan apa pun, salah satunya adalah hak untuk tidak dituntut atas dasar...",
+      opsi: ["Hukum adat", "Hukum yang berlaku surut", "Hukum perdata", "Peraturan daerah"],
+      kunci: 1,
+      info: "Pasal 28I ayat (1): non-derogable rights termasuk asas non-retroaktif."
+    },
+    {
+      tanya: "Pasal 28J UUD 1945 merupakan pasal penutup HAM yang mengatur tentang...",
+      opsi: [
+        "Hak hidup",
+        "Kewajiban menghormati HAM orang lain dan pembatasan HAM oleh UU",
+        "Hak milik pribadi",
+        "Kebebasan pers"
+      ],
+      kunci: 1,
+      info: "Pasal 28J: kewajiban asasi manusia dan pembatasannya."
+    }
+  ],
+
+  "Bab XI & XII (Agama & Hankam - Pasal 29 s.d. 30)": [
+    {
+      tanya: "Pasal 29 ayat (1) dan (2) UUD 1945 menegaskan bahwa negara berdasar atas Ketuhanan YME dan menjamin kemerdekaan tiap-tiap penduduk untuk...",
+      opsi: [
+        "Memilih partai politik",
+        "Memeluk agamanya masing-masing dan beribadat menurut agama dan kepercayaan itu",
+        "Menentukan mata uang sendiri",
+        "Mendirikan organisasi rahasia"
+      ],
+      kunci: 1,
+      info: "Pasal 29 ayat (2): jaminan kemerdekaan beragama dan beribadat."
+    },
+    {
+      tanya: "Menurut Pasal 30 ayat (2) UUD 1945, dalam Sishankamrata, TNI dan Polri adalah kekuatan utama, sedangkan rakyat adalah...",
+      opsi: ["Kekuatan inti", "Kekuatan pendukung", "Kekuatan cadangan luar negeri", "Kekuatan pengawas"],
+      kunci: 1,
+      info: "Pasal 30 ayat (2): TNI & Polri = kekuatan utama; Rakyat = kekuatan pendukung."
+    }
+  ],
+
+  "Bab XIII & XIV (Pendidikan, Budaya, Ekonomi & Kesejahteraan - Pasal 31 s.d. 34)": [
+    {
+      tanya: "Menurut Pasal 31 ayat (4) UUD 1945, prioritas anggaran pendidikan dari APBN dan APBD adalah sekurang-kurangnya...",
+      opsi: ["10%", "15%", "20%", "25%"],
+      kunci: 2,
+      info: "Pasal 31 ayat (4): sekurang-kurangnya 20%."
+    },
+    {
+      tanya: "Menurut Pasal 32 ayat (2) UUD 1945, negara menghormati dan memelihara... sebagai kekayaan budaya nasional.",
+      opsi: ["Bahasa asing", "Bahasa daerah", "Bahasa isyarat internasional", "Bahasa pemrograman"],
+      kunci: 1,
+      info: "Pasal 32 ayat (2): bahasa daerah."
+    },
+    {
+      tanya: "Menurut Pasal 33 ayat (1) dan (3) UUD 1945, perekonomian disusun berdasar asas kekeluargaan, serta bumi, air, dan kekayaan alam dikuasai negara untuk...",
+      opsi: [
+        "Keuntungan perusahaan swasta",
+        "Sebesar-besar kemakmuran rakyat",
+        "Pendapatan ekspor semata",
+        "Biaya kampanye pemilu"
+      ],
+      kunci: 1,
+      info: "Pasal 33 ayat (3): untuk sebesar-besar kemakmuran rakyat."
+    },
+    {
+      tanya: "Menurut Pasal 34 ayat (1) UUD 1945, fakir miskin dan anak-anak yang terlantar dipelihara oleh...",
+      opsi: ["Keluarga terdekat", "Negara", "Masyarakat lokal", "Lembaga swasta"],
+      kunci: 1,
+      info: "Pasal 34 ayat (1): dipelihara oleh negara."
+    }
+  ],
+
+  "Bab XV, XVI, Aturan Peralihan & Tambahan (Pasal 35 s.d. 37)": [
+    {
+      tanya: "Pasal 35 UUD 1945 menyatakan bahwa Bendera Negara Indonesia ialah...",
+      opsi: ["Merah Putih", "Sang Merah Putih", "Sang Saka Merah", "Dwi Warna"],
+      kunci: 1,
+      info: "Pasal 35: Sang Merah Putih."
+    },
+    {
+      tanya: "Pasal 36 UUD 1945 menyatakan bahwa Bahasa Negara ialah...",
+      opsi: ["Bahasa Melayu", "Bahasa Indonesia", "Bahasa Nusantara", "Bahasa Daerah"],
+      kunci: 1,
+      info: "Pasal 36: Bahasa Indonesia."
+    },
+    {
+      tanya: "Pasal 36A UUD 1945 mengatur tentang...",
+      opsi: ["Lagu Kebangsaan", "Lambang Negara Garuda Pancasila dengan semboyan Bhinneka Tunggal Ika", "Bendera Negara", "Bahasa Negara"],
+      kunci: 1,
+      info: "Pasal 36A: Lambang Negara."
+    },
+    {
+      tanya: "Pasal 36B UUD 1945 mengatur tentang...",
+      opsi: ["Bendera Negara", "Bahasa Negara", "Lambang Negara", "Lagu Kebangsaan Indonesia Raya"],
+      kunci: 3,
+      info: "Pasal 36B: Lagu Kebangsaan ialah Indonesia Raya."
+    },
+    {
+      tanya: "Pasal 36C UUD 1945 menyatakan bahwa ketentuan lebih lanjut mengenai Bendera, Bahasa, Lambang Negara, serta Lagu Kebangsaan diatur dengan...",
+      opsi: ["Peraturan Presiden", "Undang-Undang", "Ketetapan MPR", "Keputusan Menteri"],
+      kunci: 1,
+      info: "Pasal 36C: diatur dengan undang-undang."
+    },
+    {
+      tanya: "Menurut Pasal 37 UUD 1945, syarat perubahan UUD adalah usul min. 1/3, hadir min. 2/3, setuju min. 50%+1, dan bagian yang tidak dapat diubah adalah...",
+      opsi: ["Masa jabatan Presiden", "Bentuk Negara Kesatuan Republik Indonesia", "Anggaran pendidikan", "Jumlah anggota DPR"],
+      kunci: 1,
+      info: "Pasal 37 ayat (5): bentuk NKRI tidak dapat dilakukan perubahan."
+    },
+    {
+      tanya: "Menurut Aturan Peralihan Pasal I, segala peraturan perundang-undangan yang ada masih tetap berlaku selama...",
+      opsi: [
+        "Disetujui Presiden",
+        "Belum diadakan yang baru menurut Undang-Undang Dasar ini",
+        "Dinyatakan sah oleh MK",
+        "Belum melewati 5 tahun"
+      ],
+      kunci: 1,
+      info: "Aturan Peralihan Pasal I."
+    },
+    {
+      tanya: "Menurut Aturan Peralihan Pasal II, semua lembaga negara yang ada masih tetap berfungsi sepanjang untuk melaksanakan ketentuan UUD dan...",
+      opsi: [
+        "Belum diadakan yang baru menurut Undang-Undang Dasar ini",
+        "Mendapat izin dari MPR",
+        "Disetujui oleh DPR",
+        "Belum dibubarkan Presiden"
+      ],
+      kunci: 0,
+      info: "Aturan Peralihan Pasal II."
+    },
+    {
+      tanya: "Menurut Aturan Peralihan Pasal III, sebelum Mahkamah Konstitusi dibentuk (selambat-lambatnya 17 Agustus 2003), segala kewenangannya dilakukan oleh...",
+      opsi: ["MPR", "DPR", "Mahkamah Agung", "Komisi Yudisial"],
+      kunci: 2,
+      info: "Aturan Peralihan Pasal III."
+    },
+    {
+      tanya: "Menurut Aturan Tambahan Pasal I, MPR ditugasi meninjau materi dan status hukum TAP MPRS dan TAP MPR pada Sidang MPR tahun...",
+      opsi: ["2002", "2003", "2004", "2005"],
+      kunci: 1,
+      info: "Aturan Tambahan Pasal I."
+    },
+    {
+      tanya: "Menurut Aturan Tambahan Pasal II, setelah perubahan UUD 1945 ditetapkan, UUD NRI Tahun 1945 terdiri atas...",
+      opsi: [
+        "Pembukaan, Batang Tubuh, dan Penjelasan",
+        "Pembukaan dan pasal-pasal",
+        "Pembukaan, pasal-pasal, dan Penjelasan",
+        "Batang Tubuh dan Aturan Tambahan"
+      ],
+      kunci: 1,
+      info: "Aturan Tambahan Pasal II: terdiri atas Pembukaan dan pasal-pasal."
+    }
+  ]
 };
