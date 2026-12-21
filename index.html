@@ -762,6 +762,20 @@
     }).join("");
   }
 
+    function buatTombolFilter(tujuan) {
+    const daftar = ["SEMUA", "TWK", "TIU", "TKP"];
+    return `
+      <div class="btn-row" style="margin-top:0; margin-bottom:20px;">
+        ${daftar.map(k => `
+          <button class="${filterAktif === k ? 'btn-primary' : 'btn-secondary'}"
+            onclick="filterAktif='${k}'; ${tujuan}('${k}')">
+            ${k === "SEMUA" ? "Semua" : k}
+          </button>
+        `).join("")}
+      </div>
+    `;
+  }
+  
   function tampilkanBeranda() {
     setNavAktif("nav-beranda");
     const semuaMateri = Object.keys(BANK_MATERI);
