@@ -2136,6 +2136,7 @@ const SOAL_TWK = {
   ]
   },
 
+"Pemilu" : {
   "Pengertian, Sejarah & Asas Pemilu": [
     {
       tanya: "Pada awalnya, Pemilihan Umum (Pemilu) di Indonesia hanya ditujukan untuk memilih anggota lembaga perwakilan berikut, yaitu...",
@@ -2381,4 +2382,5 @@ const SOAL_TWK = {
       info: "Presidential threshold UU No. 42 Tahun 2008: min. 20% kursi DPR atau 25% suara sah nasional."
     }
   ]
+}
 };
