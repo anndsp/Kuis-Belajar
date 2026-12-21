@@ -1293,5 +1293,1089 @@ const SOAL_TWK = {
       kunci: 1,
       info: "Aturan Tambahan Pasal II: terdiri atas Pembukaan dan pasal-pasal."
     }
+  ],
+  "Pancasila": [
+    {
+      tanya: "Secara etimologis, kata 'Pancasila' berasal dari bahasa Sansekerta, yaitu 'pañca' dan 'śīla' yang berarti...",
+      opsi: [
+        "Lima tiang atau pondasi",
+        "Lima prinsip atau asas",
+        "Lima janji atau sumpah",
+        "Lima kekuatan atau hukum"
+      ],
+      kunci: 1,
+      info: "Pañca berarti lima, śīla berarti prinsip atau asas."
+    },
+    {
+      tanya: "Berikut ini adalah rumusan 'Lima Dasar' yang disampaikan oleh Muhammad Yamin dalam pidatonya tanggal 29 Mei 1945, KECUALI...",
+      opsi: [
+        "Peri Kebangsaan",
+        "Peri Kemanusiaan",
+        "Internasionalisme",
+        "Kesejahteraan Rakyat"
+      ],
+      kunci: 2,
+      info: "Lima Dasar M. Yamin (29 Mei 1945): Peri Kebangsaan, Peri Kemanusiaan, Peri Ketuhanan, Peri Kerakyatan, dan Kesejahteraan Rakyat. Internasionalisme adalah usulan Soekarno."
+    },
+    {
+      tanya: "Siapakah yang menyampaikan gagasan lima dasar negara dengan nama 'Panca Sila' pada tanggal 1 Juni 1945?",
+      opsi: [
+        "Muhammad Yamin",
+        "Dr. Soepomo",
+        "Ir. Soekarno",
+        "Drs. Moh. Hatta"
+      ],
+      kunci: 2,
+      info: "Ir. Soekarno menyampaikan pidato 1 Juni 1945 dengan urutan: Kebangsaan, Internasionalisme, Mufakat/perwakilan/permusyawaratan, Kesejahteraan, Ketuhanan."
+    },
+    {
+      tanya: "Menurut pidato Ir. Soekarno tanggal 1 Juni 1945, atas petunjuk siapakah lima dasar negara tersebut dinamakan 'Pancasila' dan bukan 'Panca Dharma'?",
+      opsi: [
+        "Panitia Sembilan",
+        "Seorang teman ahli bahasa",
+        "Ketua BPUPKI",
+        "Pemerintah Jepang"
+      ],
+      kunci: 1,
+      info: "Soekarno berkata: 'Namanya bukan Panca Dharma, tetapi saya namakan ini dengan petunjuk seorang teman kita ahli bahasa namanya ialah Pancasila.'"
+    },
+    {
+      tanya: "Manakah urutan yang benar mengenai dokumen penetapan rumusan resmi Pancasila?",
+      opsi: [
+        "Piagam Jakarta (22 Juni 1945) → Pembukaan UUD (18 Agustus 1945) → Mukaddimah Konstitusi RIS (27 Desember 1949) → Mukaddimah UUDS (15 Agustus 1950)",
+        "Pembukaan UUD (18 Agustus 1945) → Piagam Jakarta (22 Juni 1945) → Mukaddimah UUDS (15 Agustus 1950) → Mukaddimah Konstitusi RIS (27 Desember 1949)",
+        "Piagam Jakarta (22 Juni 1945) → Mukaddimah Konstitusi RIS (27 Desember 1949) → Pembukaan UUD (18 Agustus 1945) → Dekrit Presiden (5 Juli 1959)",
+        "Mukaddimah UUDS (15 Agustus 1950) → Piagam Jakarta (22 Juni 1945) → Pembukaan UUD (18 Agustus 1945) → Mukaddimah Konstitusi RIS (27 Desember 1949)"
+      ],
+      kunci: 0,
+      info: "Trik ingat 5 rumusan: (1) Piagam Jakarta 22 Juni 45, (2) Pembukaan UUD 18 Ags 45, (3) RIS 27 Des 49, (4) UUDS 15 Ags 50, (5) Dekrit 5 Juli 59 (Rumusan 2 dijiwai Rumusan 1)."
+    },
+    {
+      tanya: "Tanggal 1 Oktober ditetapkan sebagai Hari Kesaktian Pancasila untuk memperingati kegagalan upaya mengubah ideologi Pancasila menjadi komunis melalui peristiwa...",
+      opsi: [
+        "Agresi Militer Belanda",
+        "Gerakan 30 September (G30S/PKI) tahun 1965",
+        "Dekrit Presiden 5 Juli 1959",
+        "Reformasi 1998"
+      ],
+      kunci: 1,
+      info: "30 September diperingati sebagai Hari Peringatan Gerakan 30 September; 1 Oktober ditetapkan sebagai Hari Kesaktian Pancasila."
+    }
+  ],
+
+  "Sejarah & Naskah UUD 1945": [
+    {
+      tanya: "Sebelum dilakukan 4 kali perubahan (amandemen), berapakah jumlah bab, pasal, dan ayat pada Batang Tubuh UUD 1945?",
+      opsi: [
+        "16 bab, 37 pasal, 65 ayat",
+        "20 bab, 73 pasal, 194 ayat",
+        "16 bab, 37 pasal, 49 ayat",
+        "19 bab, 70 pasal, 170 ayat"
+      ],
+      kunci: 0,
+      info: "Sebelum amandemen: Pembukaan, Batang Tubuh (16 bab, 37 pasal, 65 ayat, 4 pasal Aturan Peralihan, 2 ayat Aturan Tambahan), dan Penjelasan."
+    },
+    {
+      tanya: "Setelah dilakukan 4 kali amandemen (1999–2002), UUD 1945 memiliki...",
+      opsi: [
+        "16 bab, 37 pasal, 65 ayat, 4 pasal Aturan Peralihan, 2 ayat Aturan Tambahan",
+        "20 bab, 73 pasal, 194 ayat, 3 pasal Aturan Peralihan, 2 pasal Aturan Tambahan",
+        "21 bab, 75 pasal, 194 ayat, 3 pasal Aturan Peralihan, 2 pasal Aturan Tambahan",
+        "20 bab, 70 pasal, 190 ayat, 4 pasal Aturan Peralihan, 2 pasal Aturan Tambahan"
+      ],
+      kunci: 1,
+      info: "Trik ingat pasca-amandemen: 20 bab, 73 pasal, 194 ayat, 3 Aturan Peralihan, 2 Aturan Tambahan."
+    },
+    {
+      tanya: "Badan Penyelidik Usaha Persiapan Kemerdekaan Indonesia (BPUPKI) dibentuk pada tanggal...",
+      opsi: [
+        "29 April 1945",
+        "28 Mei 1945",
+        "1 Juni 1945",
+        "22 Juni 1945"
+      ],
+      kunci: 0,
+      info: "BPUPKI dibentuk 29 April 1945; Sidang I: 28 Mei–1 Juni 1945; Sidang II: 10–17 Juli 1945."
+    },
+    {
+      tanya: "Anak kalimat dalam Piagam Jakarta yang dihilangkan sebelum disahkan menjadi naskah Pembukaan UUD 1945 pada 18 Agustus 1945 oleh PPKI adalah...",
+      opsi: [
+        "Berdasarkan kepada Ketuhanan Yang Maha Esa",
+        "Dengan kewajiban menjalankan syariah Islam bagi pemeluk-pemeluknya",
+        "Atas berkat rakhmat Allah Yang Maha Kuasa",
+        "Dengan mewujudkan suatu Keadilan sosial bagi seluruh rakyat Indonesia"
+      ],
+      kunci: 1,
+      info: "Tujuh kata tersebut dihapus demi menjaga persatuan bangsa sebelum disahkan PPKI pada 18 Agustus 1945."
+    },
+    {
+      tanya: "Kapan pengesahan UUD 1945 dikukuhkan oleh Komite Nasional Indonesia Pusat (KNIP)?",
+      opsi: [
+        "18 Agustus 1945",
+        "22 Juni 1945",
+        "29 Agustus 1945",
+        "16 Oktober 1945"
+      ],
+      kunci: 2,
+      info: "PPKI mengesahkan UUD 1945 pada 18 Agustus 1945; KNIP mengukuhkannya pada sidang tanggal 29 Agustus 1945."
+    },
+    {
+      tanya: "Mengapa naskah rancangan UUD 1945 yang disusun pada Sidang Kedua (10–17 Juli 1945) disebut oleh 'BPUPK' tanpa kata 'Indonesia'?",
+      opsi: [
+        "Karena belum mendapat izin dari Sekutu",
+        "Karena hanya diperuntukkan bagi tanah Jawa saja (di Sumatera ada BPUPK tersendiri)",
+        "Karena Indonesia belum memproklamasikan kemerdekaan",
+        "Karena singkatan resminya memang demikian"
+      ],
+      kunci: 1,
+      info: "BPUPK tanpa kata 'Indonesia' hanya diperuntukkan untuk tanah Jawa; di Sumatera ada BPUPK untuk Sumatera."
+    }
+  ],
+
+  "Periode Berlakunya UUD 1945": [
+    {
+      tanya: "Maklumat Wakil Presiden Nomor X tanggal 16 Oktober 1945 memutuskan bahwa...",
+      opsi: [
+        "Bentuk negara berubah menjadi federasi",
+        "KNIP diserahi kekuasaan legislatif karena MPR dan DPR belum terbentuk",
+        "Kabinet diubah menjadi parlementer penuh",
+        "UUD 1945 diganti dengan Konstitusi RIS"
+      ],
+      kunci: 1,
+      info: "Pada 14 November 1945 dibentuk pula Kabinet Semi-Presidensiel ('Semi-Parlementer') pertama."
+    },
+    {
+      tanya: "Pada periode berlakunya Konstitusi RIS 1949 (27 Desember 1949 – 17 Agustus 1950), sistem pemerintahan dan bentuk negara Indonesia adalah...",
+      opsi: [
+        "Presidensiel dan Kesatuan",
+        "Parlementer dan Federasi",
+        "Semi-Presidensiel dan Kesatuan",
+        "Parlementer dan Republik Absolut"
+      ],
+      kunci: 1,
+      info: "Masa Konstitusi RIS 1949: sistem pemerintahan parlementer, bentuk negara federasi."
+    },
+    {
+      tanya: "Apa latar belakang dikeluarkannya Dekrit Presiden 5 Juli 1959 yang memberlakukan kembali UUD 1945?",
+      opsi: [
+        "Terjadinya pemberontakan G30S/PKI",
+        "Sidang Konstituante 1959 gagal menghasilkan UUD baru karena tarik ulur kepentingan partai politik",
+        "Tuntutan Reformasi 1998",
+        "Lepasnya Provinsi Timor Timur"
+      ],
+      kunci: 1,
+      info: "Dekrit Presiden 5 Juli 1959 dikukuhkan secara aklamasi oleh DPR pada 22 Juli 1959."
+    },
+    {
+      tanya: "Berikut ini merupakan penyimpangan UUD 1945 pada periode 5 Juli 1959–1966, KECUALI...",
+      opsi: [
+        "Presiden mengangkat Ketua dan Wakil Ketua MPR/DPR dan MA serta Wakil Ketua DPA menjadi Menteri Negara",
+        "MPRS menetapkan Soekarno sebagai presiden seumur hidup",
+        "Pemberontakan PKI melalui G30S/PKI",
+        "Diberlakukannya UU Nomor 5 Tahun 1985 tentang Referendum"
+      ],
+      kunci: 3,
+      info: "UU No. 5 Tahun 1985 tentang Referendum berlaku pada masa Orde Baru (1966–1998), bukan periode 1959–1966."
+    },
+    {
+      tanya: "Pada masa Orde Baru (11 Maret 1966 – 21 Mei 1998), UUD 1945 dijadikan konstitusi yang sangat 'sakral' melalui peraturan berikut, KECUALI...",
+      opsi: [
+        "TAP MPR No. I/MPR/1983 (MPR tidak berkehendak mengubah UUD 1945)",
+        "TAP MPR No. IV/MPR/1983 tentang Referendum",
+        "UU No. 5 Tahun 1985 tentang Referendum",
+        "Maklumat Wakil Presiden Nomor X"
+      ],
+      kunci: 3,
+      info: "Tiga aturan sakralisasi Orde Baru: TAP MPR I/1983, TAP MPR IV/1983, dan UU 5/1985."
+    },
+    {
+      tanya: "Periode 21 Mei 1998 – 19 Oktober 1999 dalam sejarah ketatanegaraan Indonesia dikenal sebagai...",
+      opsi: [
+        "Masa Orde Lama",
+        "Masa Transisi",
+        "Masa Demokrasi Terpimpin",
+        "Masa Konstitusi RIS"
+      ],
+      kunci: 1,
+      info: "Masa transisi dimulai saat Presiden Soeharto digantikan B.J. Habibie sampai lepasnya Provinsi Timor Timur dari NKRI."
+    },
+    {
+      tanya: "Manakah jadwal sidang MPR dan hasil amandemen UUD 1945 (1999–2002) yang BENAR?",
+      opsi: [
+        "Sidang Umum MPR 1999 (14–21 Okt 1999): Perubahan I; Sidang Tahunan 2000 (7–18 Ags 2000): Perubahan II; Sidang Tahunan 2001 (1–9 Nov 2001): Perubahan III; Sidang Tahunan 2002 (1–11 Ags 2002): Perubahan IV",
+        "Sidang Tahunan 1999 (7–18 Ags 1999): Perubahan I; Sidang Umum 2000 (14–21 Okt 2000): Perubahan II",
+        "Sidang Tahunan 2001 (1–11 Ags 2001): Perubahan III; Sidang Tahunan 2002 (1–9 Nov 2002): Perubahan IV",
+        "Semua perubahan ditetapkan dalam Sidang Umum MPR bulan Oktober setiap tahunnya"
+      ],
+      kunci: 0,
+      info: "Kesepakatan amandemen: tidak mengubah Pembukaan, tetap mempertahankan NKRI, dan mempertegas sistem presidensiil."
+    }
+  ],
+
+  "Lambang Negara, Bendera, Bahasa & Lagu": [
+    {
+      tanya: "Lambang Garuda Pancasila ditetapkan sebagai lambang negara melalui...",
+      opsi: [
+        "PP No. 66 Tahun 1951 tanggal 17 Oktober 1951",
+        "PP No. 43 Tahun 1958",
+        "UU No. 5 Tahun 1985",
+        "Dekrit Presiden 5 Juli 1959"
+      ],
+      kunci: 0,
+      info: "PP No. 66 Tahun 1951 menetapkan lambang negara; PP No. 43 Tahun 1958 mengatur penggunaannya."
+    },
+    {
+      tanya: "Gambar burung Garuda pada lambang negara Indonesia terinspirasi dari khazanah peradaban bangsa yang terdapat pada beberapa candi, yaitu...",
+      opsi: [
+        "Borobudur, Mendut, dan Pawon",
+        "Prambanan, Dieng, dan Panataran",
+        "Singosari, Penataran, dan Kalasan",
+        "Ratu Boko, Sewu, dan Plaosan"
+      ],
+      kunci: 1,
+      info: "Gambar Garuda terdapat pada candi Prambanan, Dieng, dan Panataran sebagai lambang tenaga pembangunan."
+    },
+    {
+      tanya: "Arti jumlah bulu pada masing-masing bagian tubuh Garuda Pancasila yang benar adalah...",
+      opsi: [
+        "Tiap sayap 17, ekor 8, di bawah perisai 19, leher 45",
+        "Tiap sayap 8, ekor 17, di bawah perisai 45, leher 19",
+        "Tiap sayap 17, ekor 19, di bawah perisai 8, leher 45",
+        "Tiap sayap 45, ekor 8, di bawah perisai 19, leher 17"
+      ],
+      kunci: 0,
+      info: "17 (tiap sayap) - 8 (ekor) - 19 (di bawah perisai) - 45 (leher) = Tanggal Proklamasi 17 Agustus 1945."
+    },
+    {
+      tanya: "Pada perisai Garuda Pancasila, simbol yang memiliki warna latar belakang MERAH adalah...",
+      opsi: [
+        "Pohon beringin dan padi-kapas",
+        "Kepala banteng dan rantai baja",
+        "Bintang dan pohon beringin",
+        "Rantai baja dan padi-kapas"
+      ],
+      kunci: 1,
+      info: "Latar belakang merah: kepala banteng (sila 4) & rantai baja (sila 2). Latar putih: pohon beringin (sila 3) & padi-kapas (sila 5)."
+    },
+    {
+      tanya: "Garis tebal yang melintang di tengah perisai Garuda Pancasila melambangkan bahwa...",
+      opsi: [
+        "Indonesia adalah negara hukum",
+        "Indonesia dilalui garis khatulistiwa",
+        "Indonesia berbentuk negara kepulauan",
+        "Persatuan dan kesatuan bangsa"
+      ],
+      kunci: 1,
+      info: "Garis tebal di tengah perisai = garis khatulistiwa."
+    },
+    {
+      tanya: "Semboyan 'Bhinneka Tunggal Ika' berasal dari bahasa Jawa Kuno dan diambil dari kitab Sutasoma karangan...",
+      opsi: [
+        "Empu Prapanca",
+        "Empu Tantular",
+        "Empu Kanwa",
+        "Empu Sedah"
+      ],
+      kunci: 1,
+      info: "Kalimat lengkapnya: 'Siwatattwa lawan Buddhatattwa tunggal, bhinneka tunggal ika, tanhana dharma mangrwa'. Secara harfiah berarti: beda itu (tetapi) satu itu."
+    },
+    {
+      tanya: "Lagu Kebangsaan 'Indonesia Raya' diciptakan oleh Wage Rudolf Supratman sekitar tahun 1924 dan pertama kali diperdengarkan pada...",
+      opsi: [
+        "Proklamasi Kemerdekaan 17 Agustus 1945",
+        "Kongres Pemuda Indonesia II di Jakarta tanggal 28 Oktober 1928",
+        "Sidang Pertama BPUPKI tanggal 29 Mei 1945",
+        "Kongres Pemuda Indonesia I tahun 1926"
+      ],
+      kunci: 1,
+      info: "Diperdengarkan pertama kali pada Kongres Pemuda Indonesia II, Jakarta, 28 Oktober 1928."
+    }
+  ],
+
+   "Politik Indonesia & Proses Reformasi": [
+    {
+      tanya: "Indonesia tidak menganut sistem pemisahan kekuasaan (separation of power), melainkan sistem pembagian kekuasaan yang disebut...",
+      opsi: ["Balance of power", "Distribution of power", "Centralization of power", "Parliamentary sovereignty"],
+      kunci: 1,
+      info: "Distribution of power berarti pembagian kekuasaan dengan sentral berada pada pemerintah Indonesia."
+    },
+    {
+      tanya: "Kekuasaan eksekutif (Presiden) dalam bidang yudikatif meliputi...",
+      opsi: [
+        "Menetapkan Perpu dan Peraturan Pemerintah",
+        "Pemberian grasi, abolisi, amnesti, dan rehabilitasi",
+        "Menguji undang-undang terhadap UUD",
+        "Mengadili pada tingkat kasasi"
+      ],
+      kunci: 1,
+      info: "Sedangkan di bidang legislatif, eksekutif berwenang menetapkan Perpu dan Peraturan Pemerintah (PP)."
+    },
+    {
+      tanya: "Sistem pemerintahan Indonesia menurut materi sering disebut sebagai...",
+      opsi: [
+        "Sistem pemerintahan parlementer murni",
+        "Sistem pemerintahan presidensial dengan sifat parlementer",
+        "Sistem pemerintahan semi-presidensial murni",
+        "Sistem pemerintahan federasi"
+      ],
+      kunci: 1,
+      info: "Presiden (eksekutif) memiliki sebagian kekuasaan yudikatif dan legislatif."
+    },
+    {
+      tanya: "Pada awal proses reformasi (sebelum perubahan penuh), berapa jumlah total anggota MPR saat itu beserta rinciannya?",
+      opsi: [
+        "695 orang (550 DPR + 130 perwakilan daerah + 65 golongan profesi)",
+        "692 orang (560 DPR + 132 DPD)",
+        "700 orang (500 DPR + 135 perwakilan daerah + 65 golongan)",
+        "650 orang (462 DPR + 130 perwakilan daerah + 58 golongan)"
+      ],
+      kunci: 0,
+      info: "Sebelum amandemen final: 695 anggota (550 DPR, 130 utusan daerah, 65 utusan golongan)."
+    },
+    {
+      tanya: "Sebelum Pemilu 2004, DPR pernah mencakup 462 anggota yang terpilih melalui sistem...",
+      opsi: [
+        "Proporsional tertutup sepenuhnya",
+        "Distrik murni",
+        "Perwakilan distrik maupun proporsional (campuran)",
+        "Penunjukan langsung Presiden"
+      ],
+      kunci: 2,
+      info: "Sistem campuran (distrik dan proporsional)."
+    },
+    {
+      tanya: "Kapan perwakilan kelompok golongan di MPR ditiadakan, dan kapan perwakilan TNI/Polri di MPR berakhir?",
+      opsi: [
+        "Golongan 2004 ; TNI/Polri 2009",
+        "Golongan 1999 ; TNI/Polri 2004",
+        "Golongan 2009 ; TNI/Polri 2014",
+        "Keduanya berakhir pada 2004"
+      ],
+      kunci: 0,
+      info: "Kelompok golongan ditiadakan 2004; perwakilan TNI/Polri di MPR berakhir 2009."
+    }
+  ],
+
+  "Majelis Permusyawaratan Rakyat (MPR)": [
+    {
+      tanya: "Berapakah jumlah anggota MPR periode 2009–2014 beserta komposisinya?",
+      opsi: [
+        "695 orang (550 DPR + 145 DPD)",
+        "692 orang (560 DPR + 132 DPD)",
+        "650 orang (500 DPR + 150 DPD)",
+        "700 orang (568 DPR + 132 DPD)"
+      ],
+      kunci: 1,
+      info: "Periode 2009–2014: 692 anggota MPR (560 DPR + 132 DPD)."
+    },
+    {
+      tanya: "Sejak tahun berapakah Presiden dan Wakil Presiden dipilih langsung oleh rakyat dan tidak lagi oleh MPR?",
+      opsi: ["Sejak 1999", "Sejak Sidang MPR 2002", "Setelah Sidang MPR 2003 (Pilpres 2004)", "Sejak 2009"],
+      kunci: 2,
+      info: "Setelah Sidang MPR 2003, Presiden dan Wapres dipilih langsung oleh rakyat."
+    },
+    {
+      tanya: "Berapakah syarat kehadiran (kuorum) sidang MPR untuk masing-masing agenda?",
+      opsi: [
+        "3/4 (pemberhentian Presiden/Wapres), 2/3 (ubah UUD), 50%+1 (sidang lainnya)",
+        "2/3 (pemberhentian Presiden/Wapres), 3/4 (ubah UUD), 50%+1 (sidang lainnya)",
+        "3/4 (ubah UUD), 1/2 (pemberhentian), 2/3 (sidang lainnya)",
+        "Semua agenda cukup 50%+1"
+      ],
+      kunci: 0,
+      info: "Trik ingat kuorum MPR: 3/4 pemakzulan, 2/3 ubah UUD, 50%+1 lainnya."
+    },
+    {
+      tanya: "Putusan MPR sah apabila disetujui oleh... untuk memutus usul pemberhentian Presiden/Wapres, dan... untuk perkara lainnya.",
+      opsi: [
+        "2/3 anggota hadir ; 50%+1 dari seluruh jumlah anggota MPR",
+        "3/4 anggota hadir ; 2/3 anggota hadir",
+        "50%+1 anggota hadir ; 2/3 seluruh anggota MPR",
+        "Aklamasi ; 50%+1 anggota hadir"
+      ],
+      kunci: 0,
+      info: "Sebelum voting suara terbanyak, terlebih dahulu diupayakan musyawarah untuk mufakat."
+    },
+    {
+      tanya: "Alat kelengkapan MPR terdiri atas...",
+      opsi: [
+        "Pimpinan, Panitia Ad Hoc, dan Badan Kehormatan",
+        "Pimpinan, Komisi, dan Badan Legislasi",
+        "Pimpinan, Bamus, dan BURT",
+        "Pimpinan, Pansus, dan Panja"
+      ],
+      kunci: 0,
+      info: "Pimpinan MPR terdiri dari 1 ketua dan 4 wakil ketua."
+    },
+    {
+      tanya: "Siapakah Ketua dan para Wakil Ketua MPR periode 2009–2014?",
+      opsi: [
+        "Ketua: Taufiq Kiemas (F-PDIP); Wakil: Hajriyanto Y. Thohari, Melani Leimena Suharli, Lukman Hakim Saifudin, Ahmad Farhan Hamid",
+        "Ketua: Marzuki Alie (F-PD); Wakil: Priyo Budi Santoso, Pramono Anung, Anis Matta, Marwoto Mintohardjono",
+        "Ketua: Irman Gusman; Wakil: GKR Hemas, La Ode Ida",
+        "Ketua: Taufiq Kiemas; Wakil: Pramono Anung, Anis Matta, GKR Hemas, La Ode Ida"
+      ],
+      kunci: 0,
+      info: "5 Pimpinan MPR 2009–2014: Taufiq Kiemas (PDIP), Hajriyanto (PG), Melani Leimena (PD), Lukman Hakim (PKS), Ahmad Farhan Hamid (DPD)."
+    },
+    {
+      tanya: "Pasca-amandemen, MPR tidak lagi mengeluarkan TAP MPR, KECUALI yang berkenaan dengan...",
+      opsi: [
+        "Menetapkan GBHN dan APBN",
+        "Menetapkan Wapres menjadi Presiden, memilih Wapres yang kosong, atau memilih Presiden & Wapres yang berhenti bersamaan",
+        "Mengesahkan Undang-Undang dan Perpu",
+        "Membubarkan partai politik"
+      ],
+      kunci: 1,
+      info: "Selain 3 hal tersebut, MPR tidak lagi mengeluarkan TAP MPR."
+    }
+  ],
+
+  "Dewan Perwakilan Rakyat (DPR) - Sejarah & Pimpinan": [
+    {
+      tanya: "Lembaga semacam parlemen bentukan Belanda yang otomatis tidak diakui lagi pada 8 Maret 1942 adalah...",
+      opsi: ["Chuo Sangi In", "Volksraad", "KNIP", "Konstituante"],
+      kunci: 1,
+      info: "Pada 8 Maret 1942 penjajahan Belanda berakhir dan digantikan Jepang."
+    },
+    {
+      tanya: "Kapan dan di manakah Komite Nasional Indonesia Pusat (KNIP) diresmikan yang juga menjadi hari lahir DPR RI?",
+      opsi: [
+        "18 Agustus 1945 di Istana Merdeka",
+        "29 Agustus 1945 di Gedung Kesenian, Pasar Baru Jakarta",
+        "16 Oktober 1945 di Gedung Chuo Sangi In",
+        "17 Agustus 1945 di Pegangsaan Timur 56"
+      ],
+      kunci: 1,
+      info: "29 Agustus 1945 adalah hari lahir DPR RI."
+    },
+    {
+      tanya: "Siapakah susunan pimpinan pertama KNIP yang terpilih dalam sidang pertama?",
+      opsi: [
+        "Ketua: Mr. Kasman Singodimedjo; Wakil I: Mr. Sutardjo Kartohadikusumo; Wakil II: Mr. J. Latuharhary; Wakil III: Adam Malik",
+        "Ketua: Mr. Sutardjo; Wakil I: Kasman Singodimedjo; Wakil II: Adam Malik; Wakil III: J. Latuharhary",
+        "Ketua: Adam Malik; Wakil I: Latuharhary; Wakil II: Kasman; Wakil III: Sutardjo",
+        "Ketua: Soekarno; Wakil I: Hatta; Wakil II: Kasman; Wakil III: Adam Malik"
+      ],
+      kunci: 0,
+      info: "Trik urut KNIP: Kasman – Sutardjo – Latuharhary – Adam Malik."
+    },
+    {
+      tanya: "Sejak Proklamasi 17 Agustus 1945, DPR RI telah mengalami 16 pergantian periode. Tahun Pemilu yang tercantum dalam materi adalah...",
+      opsi: [
+        "1955, 1971, 1977, 1982, 1987, 1992, 1997, 1999, 2004, dan 2009",
+        "1955, 1966, 1971, 1976, 1981, 1986, 1991, 1999, 2004, dan 2009",
+        "1945, 1955, 1971, 1977, 1982, 1987, 1992, 1998, 2004, dan 2009",
+        "1955, 1971, 1978, 1983, 1988, 1993, 1998, 1999, 2004, dan 2009"
+      ],
+      kunci: 0,
+      info: "10 kali Pemilu DPR yang tercantum: 1955, 1971, 1977, 1982, 1987, 1992, 1997, 1999, 2004, 2009."
+    },
+    {
+      tanya: "Siapakah Ketua dan para Wakil Ketua DPR RI periode 2009–2014?",
+      opsi: [
+        "Ketua: Marzuki Alie (F-PD); Wakil: Priyo Budi Santoso (F-PG), Pramono Anung (F-PDIP), Anis Matta (F-PKS), Marwoto Mintohardjono (F-PAN)",
+        "Ketua: Taufiq Kiemas (F-PDIP); Wakil: Hajriyanto Y. Thohari, Melani Leimena Suharli, Lukman Hakim Saifudin, Ahmad Farhan Hamid",
+        "Ketua: Priyo Budi Santoso (F-PG); Wakil: Marzuki Alie, Pramono Anung, Anis Matta, Marwoto Mintohardjono",
+        "Ketua: Pramono Anung (F-PDIP); Wakil: Marzuki Alie, Priyo Budi Santoso, Anis Matta, Irman Gusman"
+      ],
+      kunci: 0,
+      info: "Pimpinan DPR 2009–2014: Marzuki Alie (PD), Priyo (PG), Pramono (PDIP), Anis Matta (PKS), Marwoto (PAN)."
+    }
+  ],
+
+  "DPR - Komisi, Alat Kelengkapan & Fraksi": [
+    {
+      tanya: "Berdasarkan UU No. 27 Tahun 2009, jika panggilan paksa DPR tidak dipenuhi tanpa alasan yang sah, yang bersangkutan dapat disandera paling lama...",
+      opsi: ["7 hari", "14 hari", "15 hari", "30 hari"],
+      kunci: 2,
+      info: "Penyanderaan paling lama 15 hari sesuai peraturan perundang-undangan."
+    },
+    {
+      tanya: "Komisi II DPR RI membidangi urusan...",
+      opsi: [
+        "Pertahanan, luar negeri, dan informasi",
+        "Pemerintahan dalam negeri, otonomi daerah, aparatur negara, dan agraria",
+        "Hukum dan perundang-undangan, HAM, dan keamanan",
+        "Pertanian, perkebunan, kehutanan, kelautan, perikanan, dan pangan"
+      ],
+      kunci: 1,
+      info: "Komisi I = pertahanan/LN/info; II = dalam negeri/otoda/agraria; III = hukum/HAM/keamanan; IV = pertanian/kehutanan/kelautan/pangan."
+    },
+    {
+      tanya: "Komisi V DPR RI membidangi urusan...",
+      opsi: [
+        "Perhubungan, telekomunikasi, pekerjaan umum, perumahan rakyat, pembangunan pedesaan dan kawasan tertinggal",
+        "Perdagangan, perindustrian, investasi, koperasi, UKM, dan BUMN",
+        "Energi, sumber daya mineral, riset dan teknologi, dan lingkungan",
+        "Agama, sosial, dan pemberdayaan perempuan"
+      ],
+      kunci: 0,
+      info: "Komisi V = perhubungan/PU/perumahan; VI = perdagangan/industri/UKM/BUMN; VII = energi/ESDM/ristek/lingkungan; VIII = agama/sosial."
+    },
+    {
+      tanya: "Komisi yang membidangi kependudukan, kesehatan, tenaga kerja, dan transmigrasi adalah...",
+      opsi: ["Komisi VIII", "Komisi IX", "Komisi X", "Komisi XI"],
+      kunci: 1,
+      info: "Komisi IX = kependudukan, kesehatan, tenaga kerja, dan transmigrasi."
+    },
+    {
+      tanya: "Komisi yang membidangi keuangan, perencanaan pembangunan nasional, perbankan, dan lembaga keuangan bukan bank adalah...",
+      opsi: ["Komisi VIII", "Komisi IX", "Komisi X", "Komisi XI"],
+      kunci: 3,
+      info: "Komisi X = pendidikan/pemuda/olahraga/pariwisata/seni/budaya; XI = keuangan/perbankan."
+    },
+    {
+      tanya: "Berapakah jumlah maksimal anggota Badan Musyawarah (Bamus) DPR?",
+      opsi: ["1/3 anggota DPR", "1/5 anggota DPR", "1/10 anggota DPR", "1/2 anggota DPR"],
+      kunci: 2,
+      info: "Anggota Bamus sebanyak-banyaknya 1/10 anggota DPR dan dipimpin langsung oleh Pimpinan DPR."
+    },
+    {
+      tanya: "Alat kelengkapan paling muda di DPR yang bersifat sementara dan rapat-rapatnya bersifat tertutup adalah...",
+      opsi: ["Badan Legislasi (Baleg)", "Badan Kehormatan (BK)", "Badan Urusan Rumah Tangga (BURT)", "Panitia Anggaran"],
+      kunci: 1,
+      info: "BK DPR meneliti dugaan pelanggaran anggota dan memberi rekomendasi sanksi atau rehabilitasi."
+    },
+    {
+      tanya: "Keanggotaan Badan Legislasi (Baleg) yang dibentuk tahun 2000 TIDAK dapat dirangkap dengan keanggotaan berikut, KECUALI...",
+      opsi: ["Pimpinan Komisi", "Badan Urusan Rumah Tangga (BURT)", "Badan Kerja Sama Antar Parlemen (BKSAP)", "Fraksi"],
+      kunci: 3,
+      info: "Baleg tidak boleh dirangkap dengan Pimpinan Komisi, BURT, dan BKSAP."
+    },
+    {
+      tanya: "Sekretariat Jenderal DPR dipimpin oleh seorang Sekretaris Jenderal yang diangkat dan diberhentikan dengan...",
+      opsi: [
+        "Keputusan Ketua DPR",
+        "Keputusan Presiden atas usul Pimpinan DPR",
+        "Keputusan Menteri PAN-RB",
+        "Sidang Paripurna DPR"
+      ],
+      kunci: 1,
+      info: "Personel Setjen DPR terdiri atas Pegawai Negeri Sipil (PNS)."
+    },
+    {
+      tanya: "Pekerjaan berikut ini yang DILARANG dirangkap oleh anggota DPR adalah, KECUALI...",
+      opsi: [
+        "Hakim pada badan peradilan, PNS, anggota TNI/Polri, dan pegawai BUMN/BUMD",
+        "Akuntan publik, konsultan, advokat/pengacara, notaris, dan dokter praktek",
+        "Pejabat struktural pada lembaga pendidikan swasta",
+        "Anggota komisi dan anggota fraksi DPR"
+      ],
+      kunci: 3,
+      info: "Anggota DPR wajib menjadi anggota salah satu komisi dan fraksi (kecuali pimpinan DPR tidak wajib di komisi)."
+    },
+    {
+      tanya: "Manakah urutan perolehan jumlah anggota 3 fraksi terbesar di DPR hasil Pemilu 2009 yang benar?",
+      opsi: [
+        "F-PD (148), F-PG (107), F-PDIP (94)",
+        "F-PG (148), F-PD (107), F-PDIP (94)",
+        "F-PDIP (148), F-PD (107), F-PG (94)",
+        "F-PD (148), F-PDIP (107), F-PG (94)"
+      ],
+      kunci: 0,
+      info: "Komposisi DPR 2009: PD 148, PG 107, PDIP 94, PKS 57, PAN 46, PPP 37, PKB 28, Gerindra 26, Hanura 17 (Total: 560)."
+    },
+    {
+      tanya: "Manakah pasangan jumlah anggota fraksi DPR hasil Pemilu 2009 yang tepat?",
+      opsi: [
+        "F-PKS (57), F-PAN (46), F-PPP (37), F-PKB (28), F-Gerindra (26), F-Hanura (17)",
+        "F-PKS (46), F-PAN (57), F-PPP (28), F-PKB (37), F-Gerindra (17), F-Hanura (26)",
+        "F-PKS (57), F-PAN (37), F-PPP (46), F-PKB (26), F-Gerindra (28), F-Hanura (17)",
+        "F-PKS (60), F-PAN (45), F-PPP (35), F-PKB (30), F-Gerindra (25), F-Hanura (15)"
+      ],
+      kunci: 0,
+      info: "PKS 57, PAN 46, PPP 37, PKB 28, Gerindra 26, Hanura 17."
+    }
+  ],
+
+  "Dewan Perwakilan Daerah (DPD)": [
+    {
+      tanya: "Jumlah anggota DPD setiap provinsi dan total keseluruhan pada periode 2009–2014 adalah...",
+      opsi: ["3 orang/provinsi (99 orang)", "4 orang/provinsi (132 orang)", "5 orang/provinsi (165 orang)", "4 orang/provinsi (136 orang)"],
+      kunci: 1,
+      info: "4 orang setiap provinsi × 33 provinsi = 132 orang."
+    },
+    {
+      tanya: "Alat kelengkapan DPD terdiri atas...",
+      opsi: [
+        "Pimpinan, Panitia Ad Hoc, Badan Kehormatan, dan Panitia lain yang diperlukan",
+        "Pimpinan, 11 Komisi, Bamus, dan Baleg",
+        "Pimpinan, Panitia Anggaran, dan BURT",
+        "Pimpinan, BKSAP, dan Pansus"
+      ],
+      kunci: 0,
+      info: "Pimpinan DPD terdiri atas seorang ketua dan 2 wakil ketua."
+    },
+    {
+      tanya: "Siapakah Pimpinan DPD periode 2009–2014 beserta asal provinsinya?",
+      opsi: [
+        "Ketua: Irman Gusman (Sumatera Barat); Wakil: Gusti Kanjeng Ratu Hemas (DI Yogyakarta) & La Ode Ida (Sulawesi Tenggara)",
+        "Ketua: La Ode Ida (Sumbar); Wakil: Irman Gusman (Sultra) & GKR Hemas (DIY)",
+        "Ketua: GKR Hemas (DIY); Wakil: Irman Gusman (Sumbar) & La Ode Ida (Sultra)",
+        "Ketua: Irman Gusman (Riau); Wakil: GKR Hemas (Jateng) & La Ode Ida (Sulsel)"
+      ],
+      kunci: 0,
+      info: "Irman Gusman (Sumbar), GKR Hemas (DIY), La Ode Ida (Sultra)."
+    }
+  ],
+
+  "Presiden & Wakil Presiden": [
+    {
+      tanya: "Berapakah perkiraan gaji Presiden Republik Indonesia per bulan yang disebutkan dalam materi?",
+      opsi: ["Sekitar 30 juta per bulan", "Sekitar 45 juta per bulan", "Sekitar 60 juta per bulan", "Sekitar 100 juta per bulan"],
+      kunci: 2,
+      info: "Dalam materi disebutkan Presiden digaji sekitar 60 juta per bulan."
+    },
+    {
+      tanya: "Dalam hal Presiden dan Wakil Presiden keduanya berhalangan tetap secara bersamaan, siapakah yang mengusulkan pasangan calon Presiden/Wapres kepada MPR?",
+      opsi: [
+        "DPR dan DPD bersama-sama",
+        "Partai politik atau gabungan partai politik yang pasangan calonnya meraih suara terbanyak pertama dan kedua dalam Pilpres sebelumnya",
+        "Mahkamah Konstitusi dan Mahkamah Agung",
+        "Menteri Luar Negeri, Dalam Negeri, dan Pertahanan"
+      ],
+      kunci: 1,
+      info: "MPR menyelenggarakan sidang selambat-lambatnya dalam waktu 30 hari."
+    },
+    {
+      tanya: "Bunyi penutup Sumpah Presiden / Janji Wakil Presiden menurut Pasal 9 UUD 1945 adalah...",
+      opsi: [
+        "...serta setia kepada Pancasila dan UUD 1945.",
+        "...serta berbakti kepada Nusa dan Bangsa.",
+        "...demi kejayaan dan kemakmuran rakyat Indonesia.",
+        "...menurut hukum dan keadilan yang berlaku."
+      ],
+      kunci: 1,
+      info: "Sumpah diawali 'Demi Allah saya bersumpah...', sedangkan Janji diawali 'Saya berjanji dengan sungguh-sungguh...', keduanya berakhir '...serta berbakti kepada Nusa dan Bangsa.'"
+    }
+  ],
+
+  "Kementerian Negara": [
+    {
+      tanya: "Undang-undang yang mengatur tentang Kementerian Negara adalah...",
+      opsi: ["UU No. 39 Tahun 2008", "UU No. 27 Tahun 2009", "UU No. 4 Tahun 2004", "UU No. 24 Tahun 2003"],
+      kunci: 0,
+      info: "UU No. 39 Tahun 2008 menjabarkan Bab V Pasal 17 UUD 1945."
+    },
+    {
+      tanya: "Kementerian koordinator yang terdapat dalam materi beserta Sekretariat Negara berjumlah 3 Menko + 1 Setneg, yaitu...",
+      opsi: [
+        "Menko Polhukam, Menko Perekonomian, Menko Kesra, dan Sekretariat Negara",
+        "Menko Maritim, Menko PMK, Menko Polhukam, dan Setkab",
+        "Menko Hukum, Menko Keuangan, Menko Sosial, dan Setneg",
+        "Menko Politik, Menko Ekonomi, Menko Pertahanan, dan Setneg"
+      ],
+      kunci: 0,
+      info: "3 Kemenko: Polhukam, Perekonomian, Kesra (+ Sekretariat Negara)."
+    },
+    {
+      tanya: "Berapakah jumlah Departemen dan Kementerian Negara yang dirinci dalam tabel pada materi Paket 35?",
+      opsi: ["18 Departemen dan 12 Kementerian Negara", "20 Departemen dan 10 Kementerian Negara", "22 Departemen dan 8 Kementerian Negara", "24 Departemen dan 10 Kementerian Negara"],
+      kunci: 1,
+      info: "Total 20 Departemen + 10 Kementerian Negara + 3 Kemenko + 1 Setneg = 34."
+    },
+    {
+      tanya: "Manakah di bawah ini yang termasuk 'Kementerian Negara' (bukan Departemen) menurut tabel pada materi?",
+      opsi: [
+        "Kementerian Energi dan Sumber Daya Mineral",
+        "Kementerian Kebudayaan dan Pariwisata",
+        "Kementerian Negara Riset dan Teknologi",
+        "Kementerian Komunikasi dan Informatika"
+      ],
+      kunci: 2,
+      info: "Ristek, Koperasi & UKM, Lingkungan Hidup, PP & PA, PAN-RB, PDT, PPN, BUMN, Perumahan Rakyat, Pemuda & Olahraga adalah 10 Kementerian Negara."
+    }
+  ],
+
+  "LPND & Lembaga Ekstra Struktural": [
+    {
+      tanya: "Berikut ini adalah daftar Lembaga Pemerintah Non Departemen (LPND), KECUALI...",
+      opsi: [
+        "ANRI, BIN, BKN, BKKBN, BKPM",
+        "BMKG, BNN, BNPB, BNP2TKI, BPOM",
+        "Bapeten, BPKP, BPPT, Bappenas, BPN, BPS",
+        "LSF, KONI, Wantimpres, DEN, DPOD"
+      ],
+      kunci: 3,
+      info: "LSF, KONI, Wantimpres, DEN, dan DPOD adalah Lembaga Ekstra Struktural."
+    },
+    {
+      tanya: "Kepanjangan dari Bapeten dan Lemsaneg dalam daftar 26 LPND adalah...",
+      opsi: [
+        "Badan Pengawas Tenaga Nuklir ; Lembaga Sandi Negara",
+        "Badan Pengkajian Teknologi ; Lembaga Sains Negara",
+        "Badan Pelaksana Tenaga Nuklir ; Lembaga Sistem Negara",
+        "Badan Penerapan Teknologi Nuklir ; Lembaga Statistik Negara"
+      ],
+      kunci: 0,
+      info: "Bapeten = Badan Pengawas Tenaga Nuklir; Lemsaneg = Lembaga Sandi Negara."
+    },
+    {
+      tanya: "Manakah yang termasuk Lembaga Ekstra Struktural dari daftar berikut?",
+      opsi: [
+        "Basarnas, BSN, BATAN, LAN, LIPI",
+        "Lemhannas, LAPAN, Lemsaneg, Perpusnas",
+        "Baperjanas, Bapek, BRR Aceh-Nias, Tim Bakorlak Inpres 6",
+        "Bakosurtanal, BPKP, BPPT, Bappenas"
+      ],
+      kunci: 2,
+      info: "Lembaga ekstra struktural dibentuk di luar struktur kementerian, departemen, maupun LPND."
+    }
+  ],
+
+  "Kekuasaan Kehakiman, MA & MK": [
+    {
+      tanya: "Pengadilan khusus di Provinsi Nanggroe Aceh Darussalam (NAD) yang berada di lingkungan peradilan agama dan umum adalah...",
+      opsi: ["Pengadilan Adat", "Peradilan Syariah Islam", "Pengadilan Tinggi Aceh", "Pengadilan Hak Asasi Manusia"],
+      kunci: 1,
+      info: "Peradilan Syariah Islam di Provinsi Nanggroe Aceh Darussalam."
+    },
+    {
+      tanya: "Manakah urutan tanggal pengalihan badan peradilan ke Mahkamah Agung (akibat UU No. 4 Tahun 2004) yang BENAR?",
+      opsi: [
+        "Umum & TUN (31 Maret 2004) → Agama (30 Juni 2004) → Militer (1 September 2004)",
+        "Agama (31 Maret 2004) → Umum & TUN (30 Juni 2004) → Militer (1 September 2004)",
+        "Militer (31 Maret 2004) → Agama (30 Juni 2004) → Umum & TUN (1 September 2004)",
+        "Umum & TUN (30 Juni 2004) → Agama (1 September 2004) → Militer (31 Maret 2004)"
+      ],
+      kunci: 0,
+      info: "Trik ingat urutan bulan tahun 2004: Maret (Umum/TUN) → Juni (Agama) → September (Militer)."
+    },
+    {
+      tanya: "Siapakah Ketua Mahkamah Agung sejak 15 Januari 2009 yang disebutkan dalam materi?",
+      opsi: ["Bagir Manan", "Harifin A. Tumpa", "Jimly Asshiddiqie", "Mohammad Mahfud MD"],
+      kunci: 1,
+      info: "Ketua MA sejak 15 Januari 2009 adalah Harifin A. Tumpa."
+    },
+    {
+      tanya: "Pada Mahkamah Agung terdapat hakim agung maksimal berjumlah...",
+      opsi: ["30 orang", "45 orang", "60 orang", "90 orang"],
+      kunci: 2,
+      info: "Hakim agung maksimal 60 orang, dapat berasal dari jalur karier maupun non-karier (profesi/akademisi)."
+    },
+    {
+      tanya: "Kapan Hakim Konstitusi pertama diambil sumpah jabatan di Istana Negara oleh Presiden?",
+      opsi: ["13 Agustus 2003", "15 Agustus 2003", "16 Agustus 2003", "19 Agustus 2003"],
+      kunci: 2,
+      info: "UU 24/2003 disahkan 13 Ags 2003; sumpah hakim 16 Ags 2003; pemilihan Ketua MK pertama 19 Ags 2003."
+    },
+    {
+      tanya: "Siapakah Ketua dan Wakil Ketua MK masa bakti 2008–2011 hasil voting tertutup 19 Agustus 2008?",
+      opsi: [
+        "Ketua: Mohammad Mahfud MD ; Wakil: Abdul Mukthie Fadjar",
+        "Ketua: Jimly Asshiddiqie ; Wakil: Mohammad Laica Marzuki",
+        "Ketua: Jimly Asshiddiqie ; Wakil: Harjono",
+        "Ketua: Akil Mochtar ; Wakil: Achmad Sodiki"
+      ],
+      kunci: 0,
+      info: "Jimly Asshiddiqie adalah ketua pertama (2003–2008), lalu pada 2008–2011 terpilih Mahfud MD & Abdul Mukthie Fadjar."
+    },
+    {
+      tanya: "Di antara nama-nama berikut, siapakah yang termasuk Hakim Konstitusi periode 2008–2013 namun menggantikan Jimly Asshiddiqie yang mengundurkan diri?",
+      opsi: ["Harjono", "Maria Farida Indrati", "Maruarar Siahaan", "Muhammad Alim"],
+      kunci: 0,
+      info: "Jimly Asshiddiqie mengundurkan diri dan digantikan oleh Harjono."
+    }
+  ],
+
+  "Badan Pemeriksa Keuangan (BPK)": [
+    {
+      tanya: "Berdasarkan Surat Penetapan Pemerintah No. 11/OEM tanggal 28 Desember 1946, BPK mulai berdiri 1 Januari 1947 di kota...",
+      opsi: ["Yogyakarta", "Magelang", "Bogor", "Jakarta"],
+      kunci: 1,
+      info: "BPK pertama kali berkedudukan sementara di Magelang dengan 9 pegawai dan Ketua R. Soerasno."
+    },
+    {
+      tanya: "Dengan surat tanggal 12 April 1947 No. 94-1, BPK mengumumkan untuk sementara masih menggunakan peraturan Algemene Rekenkamer (Hindia Belanda), yaitu...",
+      opsi: ["ICW dan IAR", "KUHP dan KUHAP", "TAP MPR dan Perpu", "UUDS dan RIS"],
+      kunci: 0,
+      info: "Algemene Rekenkamer = Badan Pemeriksa Keuangan Hindia Belanda (aturannya: ICW dan IAR)."
+    },
+    {
+      tanya: "Siapakah yang mewakili Ketua BPK di Yogyakarta berdasarkan SK Presiden RI No. 13/A/1950 terhitung mulai 1 Agustus 1949?",
+      opsi: ["R. Soerasno", "R. Kasirman", "Anwar Nasution", "Hasan Bisri"],
+      kunci: 1,
+      info: "R. Kasirman di Yogyakarta; sementara R. Soerasno diangkat Ketua Dewan Pengawas Keuangan RIS di Bogor (31 Des 1949)."
+    },
+    {
+      tanya: "Pada masa UU No. 17 Tahun 1965, Ketua dan Wakil Ketua BPK RI berkedudukan masing-masing sebagai...",
+      opsi: [
+        "Lembaga Tinggi Negara independen",
+        "Menteri Koordinator dan Menteri",
+        "Anggota DPR dan DPD",
+        "Pejabat di bawah Mahkamah Agung"
+      ],
+      kunci: 1,
+      info: "Kemudian oleh MPRS melalui TAP No. X/MPRS/1966 dikembalikan lagi menjadi Lembaga Tinggi Negara."
+    },
+    {
+      tanya: "Tiga Undang-Undang Keuangan Negara yang menunjang tugas BPK adalah...",
+      opsi: [
+        "UU 17/2003, UU 1/2004, dan UU 15/2004",
+        "UU 5/1973, UU 17/1965, dan UU 4/2004",
+        "UU 24/2003, UU 39/2008, dan UU 27/2009",
+        "UU 10/2004, UU 12/2011, dan UU 15/2004"
+      ],
+      kunci: 0,
+      info: "UU 17/2003 (Keuangan Negara), UU 1/2004 (Perbendaharaan Negara), UU 15/2004 (Pemeriksaan Pengelolaan & Tanggung Jawab Keuangan Negara)."
+    },
+    {
+      tanya: "Siapakah Ketua BPK periode 2004–2009 yang tercantum dalam materi?",
+      opsi: [
+        "Prof. Dr. H. Anwar Nasution, S.E., M.P.A.",
+        "H. Abdullah Zainie, S.H.",
+        "Drs. Imran, Ak.",
+        "Drs. Baharuddin Aritonang"
+      ],
+      kunci: 0,
+      info: "Anggota BPK 2004–2009: Anwar Nasution (Ketua), Abdullah Zainie, Imran, I Gusti Agung Rai, Hasan Bisri, Udju Djuhaeri, Baharuddin Aritonang."
+    }
+  ],
+
+  "Pengertian, Sejarah & Asas Pemilu": [
+    {
+      tanya: "Pada awalnya, Pemilihan Umum (Pemilu) di Indonesia hanya ditujukan untuk memilih anggota lembaga perwakilan berikut, yaitu...",
+      opsi: [
+        "Presiden, Wakil Presiden, dan DPR",
+        "DPR, DPRD Provinsi, dan DPRD Kabupaten/Kota",
+        "MPR, DPR, dan DPD",
+        "DPR, DPD, dan Kepala Daerah"
+      ],
+      kunci: 1,
+      info: "Awalnya pemilu hanya untuk DPR, DPRD Provinsi, dan DPRD Kabupaten/Kota. Pilpres masuk pemilu mulai 2004, Pilkada mulai 2007."
+    },
+    {
+      tanya: "Berdasarkan undang-undang nomor berapakah pemilihan kepala daerah dan wakil kepala daerah (pilkada) mulai dimasukkan sebagai bagian dari rezim pemilu pada tahun 2007?",
+      opsi: [
+        "UU Nomor 3 Tahun 1975",
+        "UU Nomor 22 Tahun 2007",
+        "UU Nomor 42 Tahun 2008",
+        "UU Nomor 27 Tahun 2009"
+      ],
+      kunci: 1,
+      info: "UU Nomor 22 Tahun 2007 memasukkan pilkada ke dalam rezim pemilu."
+    },
+    {
+      tanya: "Asas Pemilu 'Luber' (Langsung, Umum, Bebas, Rahasia) sudah ada sejak zaman...",
+      opsi: [
+        "Orde Lama",
+        "Orde Baru",
+        "Reformasi",
+        "Konstitusi RIS"
+      ],
+      kunci: 1,
+      info: "Asas Luber sudah ada sejak zaman Orde Baru; asas Jurdil (Jujur dan Adil) berkembang di era reformasi."
+    },
+    {
+      tanya: "Dalam asas Pemilu Luber, makna dari asas 'Langsung' adalah...",
+      opsi: [
+        "Pemilih harus memberikan suaranya tanpa ada paksaan dari pihak manapun",
+        "Pemilihan umum dapat diikuti seluruh warga negara yang sudah memiliki hak suara",
+        "Pemilih diharuskan memberikan suaranya secara langsung dan tidak boleh diwakilkan",
+        "Suara yang diberikan hanya diketahui oleh pemilih itu sendiri"
+      ],
+      kunci: 2,
+      info: "Langsung = tidak boleh diwakilkan; Umum = seluruh WNI yang berhak; Bebas = tanpa paksaan; Rahasia = hanya diketahui pemilih sendiri."
+    },
+    {
+      tanya: "Perlakuan yang sama terhadap peserta pemilu dan pemilih, tanpa ada pengistimewaan ataupun diskriminasi, merupakan makna dari asas...",
+      opsi: ["Umum", "Bebas", "Jujur", "Adil"],
+      kunci: 3,
+      info: "Asas jujur dan adil (Jurdil) mengikat tidak hanya pemilih dan peserta pemilu, tetapi juga penyelenggara pemilu."
+    }
+  ],
+
+  "Pemilu 1955 & 1971": [
+    {
+      tanya: "Sepanjang sejarah Indonesia (hingga 2009), telah diselenggarakan berapa kali pemilu anggota DPR, DPD, dan DPRD?",
+      opsi: ["8 kali", "9 kali", "10 kali", "11 kali"],
+      kunci: 2,
+      info: "10 kali pemilu: 1955, 1971, 1977, 1982, 1987, 1992, 1997, 1999, 2004, dan 2009."
+    },
+    {
+      tanya: "Pemilu 1955 dipersiapkan di bawah pemerintahan Perdana Menteri..., namun saat pemungutan suara kepala pemerintahan telah dipegang oleh Perdana Menteri...",
+      opsi: [
+        "Burhanuddin Harahap ; Ali Sastroamidjojo",
+        "Ali Sastroamidjojo ; Burhanuddin Harahap",
+        "Djuanda ; Ali Sastroamidjojo",
+        "Mohammad Natsir ; Burhanuddin Harahap"
+      ],
+      kunci: 1,
+      info: "Ali Sastroamidjojo mengundurkan diri sebelum pemungutan suara, sehingga digantikan Burhanuddin Harahap."
+    },
+    {
+      tanya: "Dua tahap pelaksanaan Pemilu 1955 beserta tanggalnya yang benar adalah...",
+      opsi: [
+        "Tahap I memilih DPR (29 September 1955) dan Tahap II memilih Konstituante (15 Desember 1955)",
+        "Tahap I memilih Konstituante (29 September 1955) dan Tahap II memilih DPR (15 Desember 1955)",
+        "Tahap I memilih MPR (29 September 1955) dan Tahap II memilih DPR (15 Desember 1955)",
+        "Tahap I memilih DPR (15 Desember 1955) dan Tahap II memilih Presiden (29 September 1955)"
+      ],
+      kunci: 0,
+      info: "Tahap I (29 Sep 1955): memilih DPR (diikuti 29 parpol & individu). Tahap II (15 Des 1955): memilih Konstituante."
+    },
+    {
+      tanya: "Manakah lima besar pemenang Pemilu 1955 secara berurutan?",
+      opsi: [
+        "PNI, Masyumi, Nahdlatul Ulama, PKI, dan Partai Syarikat Islam Indonesia (PSII)",
+        "Golkar, NU, Parmusi, PNI, dan PSII",
+        "PNI, PKI, Masyumi, NU, dan Golkar",
+        "PDIP, Golkar, PPP, PKB, dan PAN"
+      ],
+      kunci: 0,
+      info: "5 besar Pemilu 1955: PNI, Masyumi, NU, PKI, dan PSII."
+    },
+    {
+      tanya: "Pemilu 1971 diselenggarakan pada tanggal 5 Juli 1971 sebagai pemilu pertama Orde Baru dan diikuti oleh berapa partai politik?",
+      opsi: ["3 partai politik", "10 partai politik", "29 partai politik", "48 partai politik"],
+      kunci: 1,
+      info: "Pemilu 1971 diikuti oleh 10 partai politik."
+    },
+    {
+      tanya: "Lima besar perolehan suara pada Pemilu 1971 adalah...",
+      opsi: [
+        "Golongan Karya, NU, Parmusi, PNI, dan PSII",
+        "PNI, Masyumi, NU, PKI, dan PSII",
+        "Golkar, PPP, PDI, NU, dan PNI",
+        "PDIP, Golkar, PPP, PKB, dan PAN"
+      ],
+      kunci: 0,
+      info: "5 besar Pemilu 1971: Golkar, NU, Parmusi, PNI, dan PSII."
+    },
+    {
+      tanya: "Pada tahun 1975 diadakan fusi (penggabungan) partai politik menjadi hanya 2 parpol (PPP & PDI) dan 1 Golongan Karya berdasarkan...",
+      opsi: [
+        "UU Nomor 3 Tahun 1975",
+        "UU Nomor 5 Tahun 1985",
+        "UU Nomor 22 Tahun 2007",
+        "UU Nomor 42 Tahun 2008"
+      ],
+      kunci: 0,
+      info: "UU No. 3 Tahun 1975 tentang Partai Politik dan Golkar."
+    }
+  ],
+
+  "Pemilu 1977–1997 & Pemilu 1999": [
+    {
+      tanya: "Pemilu Orde Baru yang dilaksanakan pada tahun 1977, 1982, 1987, 1992, dan 1997 di bawah pemerintahan Presiden Soeharto seluruhnya dimenangkan oleh...",
+      opsi: [
+        "Partai Demokrasi Indonesia (PDI)",
+        "Partai Persatuan Pembangunan (PPP)",
+        "Golongan Karya (Golkar)",
+        "Partai Nasional Indonesia (PNI)"
+      ],
+      kunci: 2,
+      info: "Sesuai fusi parpol 1975, Pemilu 1977–1997 hanya diikuti 2 parpol (PPP, PDI) dan 1 Golongan Karya."
+    },
+    {
+      tanya: "Pemilu 1999 sebagai pemilu pertama pasca-runtuhnya Orde Baru diselenggarakan pada tanggal... di bawah pemerintahan Presiden... dan diikuti oleh... partai politik.",
+      opsi: [
+        "7 Juni 1999 ; B.J. Habibie ; 48 partai politik",
+        "9 April 1999 ; Abdurrahman Wahid ; 38 partai politik",
+        "5 Juli 1999 ; B.J. Habibie ; 24 partai politik",
+        "7 Juni 1999 ; Megawati ; 48 partai politik"
+      ],
+      kunci: 0,
+      info: "Pemilu 1999: 7 Juni 1999, masa Presiden B.J. Habibie, diikuti 48 partai politik."
+    },
+    {
+      tanya: "Manakah lima besar pemenang Pemilu 1999?",
+      opsi: [
+        "PDIP, Partai Golkar, PPP, PKB, dan PAN",
+        "Golkar, NU, Parmusi, PNI, dan PSII",
+        "PD, Golkar, PDIP, PKS, dan PAN",
+        "PNI, Masyumi, NU, PKI, dan PSII"
+      ],
+      kunci: 0,
+      info: "PDIP meraih suara terbanyak sekitar 35% pada Pemilu 1999."
+    },
+    {
+      tanya: "Mengapa pada tahun 1999 bukan Megawati Soekarnoputri (dari PDIP peraih suara terbanyak ~35%) yang menjadi Presiden, melainkan Abdurrahman Wahid (PKB)?",
+      opsi: [
+        "Karena PDIP mengundurkan diri dari bursa pencalonan",
+        "Karena Pemilu 1999 hanya memilih anggota MPR, DPR, dan DPRD, sementara Presiden & Wapres dipilih oleh anggota MPR",
+        "Karena Pilpres 1999 berlangsung dua putaran dan PDIP kalah tipis",
+        "Karena adanya ketentuan ambang batas 40% suara nasional"
+      ],
+      kunci: 1,
+      info: "Pemilihan langsung oleh rakyat baru dimulai pada Pilpres 2004."
+    }
+  ],
+
+  "Pemilu 2004 & Pemilu 2009": [
+    {
+      tanya: "Pada Pemilu 2004, selain memilih anggota DPR, DPRD Provinsi, dan DPRD Kab/Kota, rakyat pertama kalinya memilih lembaga perwakilan daerah baru yaitu...",
+      opsi: ["MPR", "DPD", "MK", "KY"],
+      kunci: 1,
+      info: "Pemilu 2004 juga merupakan pemilu pertama rakyat memilih langsung Presiden & Wakil Presiden."
+    },
+    {
+      tanya: "Mengapa Pilpres 2004 harus dilangsungkan dalam dua putaran?",
+      opsi: [
+        "Karena adanya kecurangan di beberapa provinsi",
+        "Karena tidak ada pasangan calon yang berhasil mendapatkan suara lebih dari 50%",
+        "Karena jumlah partai peserta melebihi 40 partai",
+        "Karena diputuskan oleh Mahkamah Konstitusi"
+      ],
+      kunci: 1,
+      info: "Putaran kedua diikuti Susilo Bambang Yudhoyono–Jusuf Kalla vs Megawati Soekarnoputri, dimenangkan oleh SBY–JK."
+    },
+    {
+      tanya: "Dalam materi disebutkan satu-satunya cacat pada pergantian kekuasaan yang mulus tanpa huru-hara pada Pilpres 2004 adalah...",
+      opsi: [
+        "Terjadinya demonstrasi besar di depan Gedung MPR",
+        "Tidak hadirnya Megawati pada upacara pelantikan Yudhoyono sebagai presiden",
+        "Penundaan pelantikan selama 30 hari",
+        "Dibatalkannya hasil penghitungan suara di 2 provinsi"
+      ],
+      kunci: 1,
+      info: "Pergantian kekuasaan 2004 menjadi sejarah Indonesia karena berlangsung mulus tanpa huru-hara."
+    },
+    {
+      tanya: "Kapan pemungutan suara Pemilu Legislatif (Pileg) 2009 diselenggarakan, setelah sebelumnya dijadwalkan pada 5 April?",
+      opsi: ["8 April 2009", "9 April 2009", "8 Juli 2009", "9 Juli 2009"],
+      kunci: 1,
+      info: "Pileg 2009: 9 April 2009 (diundur dari 5 April). Pilpres 2009: 8 Juli 2009."
+    },
+    {
+      tanya: "Pemilu Legislatif 2009 diselenggarakan untuk memilih berapa anggota DPR dan DPD periode 2009–2014?",
+      opsi: [
+        "550 anggota DPR dan 130 anggota DPD",
+        "560 anggota DPR dan 132 anggota DPD",
+        "575 anggota DPR dan 136 anggota DPD",
+        "500 anggota DPR dan 120 anggota DPD"
+      ],
+      kunci: 1,
+      info: "Pileg 2009 memilih 560 anggota DPR dan 132 anggota DPD."
+    },
+    {
+      tanya: "Sistem yang digunakan pada Pemilu Anggota DPR 2009 adalah...",
+      opsi: [
+        "Proporsional tertutup berdasarkan nomor urut",
+        "Proporsional terbuka dengan penetapan calon terpilih berdasarkan perolehan suara terbanyak",
+        "Sistem distrik murni",
+        "Penunjukan langsung oleh pimpinan partai"
+      ],
+      kunci: 1,
+      info: "Pemilu Anggota DPR 2009 diikuti oleh 38 partai politik dan merupakan yang pertama kali menggunakan suara terbanyak."
+    },
+    {
+      tanya: "Berapakah persentase suara yang diraih pasangan Susilo Bambang Yudhoyono–Boediono saat memenangkan Pilpres 8 Juli 2009 dalam satu putaran?",
+      opsi: ["52,40%", "55,20%", "60,80%", "65,10%"],
+      kunci: 2,
+      info: "SBY–Boediono meraih 60,80%, mengalahkan Megawati Soekarnoputri–Prabowo Subianto dan Muhammad Jusuf Kalla–Wiranto."
+    },
+    {
+      tanya: "Berdasarkan UU Nomor 42 Tahun 2008, syarat ambang batas pengajuan pasangan calon Presiden dan Wapres 2009 oleh parpol atau gabungan parpol peserta Pileg 2009 adalah minimal...",
+      opsi: [
+        "15% kursi DPR atau 20% suara sah nasional",
+        "20% dari jumlah kursi DPR atau 25% dari jumlah suara sah nasional",
+        "25% kursi DPR atau 30% suara sah nasional",
+        "10% kursi DPR atau 15% suara sah nasional"
+      ],
+      kunci: 1,
+      info: "Presidential threshold UU No. 42 Tahun 2008: min. 20% kursi DPR atau 25% suara sah nasional."
+    }
   ]
 };
