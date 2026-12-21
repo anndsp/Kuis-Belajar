@@ -629,7 +629,7 @@ const SOAL_TWK = {
     info: "3 prosedur perjanjian internasional: Perundingan (negotiation), Penandatanganan (signature), dan Pengesahan (ratification)."
   }
 ],
-
+"UUD 1945": {
   "Pembukaan & Bab I (Pasal 1)": [
     {
       tanya: "Dalam Pembukaan UUD 1945 alinea keempat, tujuan negara Indonesia yang mencakup 'ikut melaksanakan ketertiban dunia' berdasarkan pada...",
@@ -1293,7 +1293,8 @@ const SOAL_TWK = {
       kunci: 1,
       info: "Aturan Tambahan Pasal II: terdiri atas Pembukaan dan pasal-pasal."
     }
-  ],
+  ]
+},
   "Pancasila": [
     {
       tanya: "Secara etimologis, kata 'Pancasila' berasal dari bahasa Sansekerta, yaitu 'pañca' dan 'śīla' yang berarti...",
