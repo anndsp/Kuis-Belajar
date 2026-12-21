@@ -1841,7 +1841,7 @@ const SOAL_TWK = {
         info: "Menghargai perbedaan pendapat tanpa memaksakan kehendak dalam pengambilan keputusan bersama merupakan implementasi nilai Pancasila."
       }
     ]
-  }
+  },
 
   "Sejarah & Naskah UUD 1945": [
     {
