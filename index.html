@@ -610,14 +610,15 @@
 <script src="soal-twk.js?v=2"></script>
 <script src="soal-tiu.js?v=2"></script>
 <script src="soal-tkp.js?v=2"></script>
-<script>
+
+  <script>
   // Gabungkan semua ke BANK_MATERI agar kode lama tetap jalan
   const BANK_MATERI = {
     ...SOAL_TWK,
     ...SOAL_TIU,
     ...SOAL_TKP
   };
-  
+
   const app = document.getElementById("app");
   let daftarSoalAktif = [];
   let daftarSalah = [];
@@ -627,17 +628,26 @@
   let skor = 0;
   let modeAcak = true;
 
-    // Menyimpan daftar materi yang sudah selesai
+  // Menyimpan daftar materi yang sudah selesai
   let materiSelesai = JSON.parse(localStorage.getItem("bcpns_materi_selesai") || "[]");
 
   const FOLDER_IMG = "img/";
-  
+
   function urlFoto(namaFile) {
     if (!namaFile) return "";
     if (/^(https?:\/\/|\/|\.\/|img\/)/i.test(namaFile)) return encodeURI(namaFile);
     return encodeURI(FOLDER_IMG + namaFile);
   }
-  
+
+  function escapeAttr(teks) {
+    return String(teks ?? "")
+      .replace(/&/g, "&")
+      .replace(/"/g, """)
+      .replace(/'/g, "'")
+      .replace(/</g, "<")
+      .replace(/>/g, ">");
+  }
+
   // Daftar foto sesuai nama kategori di soal.js (opsional)
   const GAMBAR_MATERI = {
     "Sejarah BPUPKI": "Sidang BPUPKI.jpeg",
@@ -645,7 +655,6 @@
     "Sejarah PPKI": "Sejarah PPKI.jpeg",
     "TWK Tata Negara": "TWK Tata Negara.jpeg",
     "UUD 1945": "UUD 1945.jpeg",
-    
   };
 
   // Gambar rangkuman/alur yang muncul otomatis di layar Kuis Selesai
@@ -663,9 +672,8 @@
     "Kekuasaan Kehakiman, MA & MK": "Kekuasaan Kehakiman, MA & MK.jpeg",
     "Badan Pemeriksa Keuangan (BPK)": "Badan Pemeriksa Keuangan (BPK).jpeg",
     "Pemilu 1955 & 1971": "Pemilu 1955 & 1971.jpeg"
-    // nanti tinggal tambah materi lain di sini pakai koma
   };
-  
+
   // Simpan progres sederhana di browser pengguna
   let selesaiMingguIni = parseInt(localStorage.getItem("bcpns_selesai") || "0", 10);
   const targetMingguIni = 5;
@@ -685,7 +693,7 @@
     return salinan;
   }
 
-   function hitungTotalSoal(data) {
+  function hitungTotalSoal(data) {
     if (Array.isArray(data)) return data.length;
     if (data && typeof data === "object") {
       return Object.values(data).reduce((total, isi) => total + hitungTotalSoal(isi), 0);
@@ -699,8 +707,8 @@
   }
 
   let filterAktif = "SEMUA";
-  
-   function cekKategori(nama) {
+
+  function cekKategori(nama) {
     if (typeof SOAL_TIU !== "undefined" && SOAL_TIU[nama]) return "TIU";
     if (typeof SOAL_TKP !== "undefined" && SOAL_TKP[nama]) return "TKP";
     return "TWK";
@@ -714,7 +722,7 @@
     const list = batasi ? kunci.slice(0, batasi) : kunci;
 
     if (list.length === 0) {
-      return `<p class="subtext">Belum ada paket soal untuk kategori ${kategoriFilter}.</p>`;
+      return `<p class="subtext">Belum ada paket soal untuk kategori ${escapeAttr(kategoriFilter)}.</p>`;
     }
 
     return list.map((nama, idx) => {
@@ -723,29 +731,24 @@
       const jumlah = hitungTotalSoal(dataMateri);
       const estimasi = Math.max(5, Math.ceil(jumlah * 1.5));
       const kategori = cekKategori(nama);
-      const ikonCadangan = idx % 2 === 1 ? '✓' : '≡';
+      const ikonCadangan = idx % 2 === 1 ? "✓" : "≡";
       const foto = GAMBAR_MATERI[nama];
       const isiThumb = foto
-        ? `<img src="${urlFoto(foto)}" alt="${nama.replace(/"/g, '&quot;')}" onerror="this.replaceWith(Object.assign(document.createElement('span'),{textContent:'${ikonCadangan}'}))">`
-        : ikonCadangan;
+        ? `<img src="${urlFoto(foto)}" alt="${escapeAttr(nama)}" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"><span style="display:none;">${ikonCadangan}</span>`
+        : `<span>${ikonCadangan}</span>`;
 
-
-
-      // Jika data berupa Object (punya sub-bab, misal UUD 1945)
       if (adalahGrup) {
         const grupId = `grup-${idx}`;
         const daftarBab = Object.keys(dataMateri);
         const subbabHtml = daftarBab.map(bab => {
           const jmlBab = hitungTotalSoal(dataMateri[bab]);
-          const namaEsc = nama.replace(/'/g, "\\'");
-          const babEsc = bab.replace(/'/g, "\\'");
           return `
             <div class="subbab-item">
               <div>
-                <h5>${bab}</h5>
+                <h5>${escapeAttr(bab)}</h5>
                 <div class="latihan-info">${jmlBab} soal · ±${Math.max(3, Math.ceil(jmlBab * 1.5))} menit</div>
               </div>
-              <button class="btn-outline" onclick="mulaiKuis('${namaEsc}', null, '${babEsc}')">Mulai kuis →</button>
+              <button class="btn-outline" onclick='mulaiKuis(${JSON.stringify(nama)}, null, ${JSON.stringify(bab)})'>Mulai kuis →</button>
             </div>
           `;
         }).join("");
@@ -753,16 +756,16 @@
         return `
           <div class="latihan-card">
             <div class="latihan-left">
-              <div class="latihan-thumb ${idx % 2 === 1 ? 'hijau' : ''}">${isiThumb}</div>
+              <div class="latihan-thumb ${idx % 2 === 1 ? "hijau" : ""}">${isiThumb}</div>
               <div>
                 <div class="latihan-tag">${kategori} · ${daftarBab.length} Bab</div>
-                <h4>${nama}</h4>
+                <h4>${escapeAttr(nama)}</h4>
                 <div class="latihan-info">${jumlah} soal · ±${estimasi} menit</div>
               </div>
             </div>
             <div style="display:flex; gap:8px; flex-wrap:wrap;">
               <button class="btn-outline" onclick="toggleGrup('${grupId}')">Pilih Bab ▼</button>
-              <button class="btn-primary" onclick="mulaiKuis('${nama.replace(/'/g, "\\'")}')">Semua →</button>
+              <button class="btn-primary" onclick='mulaiKuis(${JSON.stringify(nama)})'>Semua →</button>
             </div>
           </div>
           <div class="grup-bab" id="${grupId}">
@@ -771,29 +774,28 @@
         `;
       }
 
-      // Jika data berupa Array biasa (tanpa sub-bab)
       return `
         <div class="latihan-card">
           <div class="latihan-left">
-            <div class="latihan-thumb ${idx % 2 === 1 ? 'hijau' : ''}">${isiThumb}</div>
+            <div class="latihan-thumb ${idx % 2 === 1 ? "hijau" : ""}">${isiThumb}</div>
             <div>
               <div class="latihan-tag">${kategori}</div>
-              <h4>${nama}</h4>
+              <h4>${escapeAttr(nama)}</h4>
               <div class="latihan-info">${jumlah} soal · ±${estimasi} menit</div>
             </div>
           </div>
-          <button class="btn-outline" onclick="mulaiKuis('${nama.replace(/'/g, "\\'")}')">Mulai kuis →</button>
+          <button class="btn-outline" onclick='mulaiKuis(${JSON.stringify(nama)})'>Mulai kuis →</button>
         </div>
       `;
     }).join("");
   }
 
-    function buatTombolFilter(tujuan) {
+  function buatTombolFilter(tujuan) {
     const daftar = ["SEMUA", "TWK", "TIU", "TKP"];
     return `
       <div class="btn-row" style="margin-top:0; margin-bottom:20px;">
         ${daftar.map(k => `
-          <button class="${filterAktif === k ? 'btn-primary' : 'btn-secondary'}"
+          <button class="${filterAktif === k ? "btn-primary" : "btn-secondary"}"
             onclick="filterAktif='${k}'; ${tujuan}('${k}')">
             ${k === "SEMUA" ? "Semua" : k}
           </button>
@@ -801,25 +803,24 @@
       </div>
     `;
   }
-  
+
   function tampilkanBeranda() {
     setNavAktif("nav-beranda");
     const semuaMateri = Object.keys(BANK_MATERI);
-    // Cari materi pertama yang belum selesai; kalau sudah semua, balik ke awal
     const kunciAktif = semuaMateri.find(m => !materiSelesai.includes(m)) || semuaMateri[0] || "Sejarah BPUPKI";
     const fileGambar = GAMBAR_MATERI[kunciAktif] || "Piagam Jakarta.jpeg";
-    const altHero = kunciAktif.replace(/"/g, """);
+    const altHero = escapeAttr(kunciAktif);
 
     const sisa = Math.max(0, targetMingguIni - selesaiMingguIni);
     const namaHari = ["Sen", "Sel", "Rab", "Kam", "Jum", "Sab", "Min"];
 
     let segHtml = "";
     for (let i = 0; i < targetMingguIni; i++) {
-      segHtml += `<div class="seg ${i < selesaiMingguIni ? 'isi' : ''}"></div>`;
+      segHtml += `<div class="seg ${i < selesaiMingguIni ? "isi" : ""}"></div>`;
     }
     let hariHtml = namaHari.map((h, i) => `
       <div>
-        <div class="hari-dot ${i < selesaiMingguIni ? 'done' : ''}">${i < selesaiMingguIni ? '✓' : '•'}</div>
+        <div class="hari-dot ${i < selesaiMingguIni ? "done" : ""}">${i < selesaiMingguIni ? "✓" : "•"}</div>
         <div class="hari-nama">${h}</div>
       </div>
     `).join("");
@@ -838,15 +839,15 @@
         <div class="hero-card">
           <div>
             <div class="pill-lanjut">📖 LANJUT BELAJAR</div>
-            <h2>${kunciAktif}</h2>
-            <div class="hero-meta">TWK · LATIHAN INTERAKTIF</div>
-            <button class="btn-lime" onclick="mulaiKuis('${kunciAktif}')">Lanjutkan Kuis →</button>
+            <h2>${escapeAttr(kunciAktif)}</h2>
+            <div class="hero-meta">${cekKategori(kunciAktif)} · LATIHAN INTERAKTIF</div>
+            <button class="btn-lime" onclick='mulaiKuis(${JSON.stringify(kunciAktif)})'>Lanjutkan Kuis →</button>
           </div>
-            <div class="hero-img-box">
+          <div class="hero-img-box">
             <img src="${urlFoto(fileGambar)}" alt="${altHero}" onerror="this.style.display='none'; document.getElementById('hero-fallback').style.display='block';">
-            <span id="hero-fallback" style="display:none; font-size:13px; color:#ddd6fe; text-align:center; padding:12px;">Unggah file ${fileGambar} ke folder img/ di GitHub</span>
+            <span id="hero-fallback" style="display:none; font-size:13px; color:#ddd6fe; text-align:center; padding:12px;">Unggah file ${escapeAttr(fileGambar)} ke folder img/ di GitHub</span>
           </div>
-
+        </div>
 
         <div class="target-card">
           <div>
@@ -855,7 +856,7 @@
             <div class="seg-bar">${segHtml}</div>
             <div class="hari-row">${hariHtml}</div>
           </div>
-          <div class="subtext">${sisa === 0 ? 'Target minggu ini tercapai!' : `${sisa} kuis lagi untuk mencapai target.`}</div>
+          <div class="subtext">${sisa === 0 ? "Target minggu ini tercapai!" : `${sisa} kuis lagi untuk mencapai target.`}</div>
         </div>
       </div>
 
@@ -866,7 +867,7 @@
         </div>
         <button class="link-ungu" onclick="tampilkanMateri()">Semua pelajaran →</button>
       </div>
-            <div class="skd-grid">
+      <div class="skd-grid">
         <div class="skd-card skd-twk" onclick="tampilkanLatihan('TWK')">
           <div class="skd-top">
             <div class="skd-icon">📜</div>
@@ -912,7 +913,7 @@
     `;
   }
 
-   function tampilkanMateri(kategori = "SEMUA") {
+  function tampilkanMateri(kategori = "SEMUA") {
     filterAktif = kategori;
     setNavAktif("nav-materi");
     app.innerHTML = `
@@ -941,7 +942,7 @@
           <h1>Semua Latihan Soal</h1>
           <p class="subtext">Pilih paket soal untuk mulai berlatih.</p>
           <label class="toggle-acak">
-            <input type="checkbox" ${modeAcak ? 'checked' : ''} onchange="modeAcak = this.checked">
+            <input type="checkbox" ${modeAcak ? "checked" : ""} onchange="modeAcak = this.checked">
             Acak urutan soal setiap mulai kuis
           </label>
         </div>
@@ -978,7 +979,6 @@
 
     let sumber = soalKhusus || (namaBab ? BANK_MATERI[namaMateri]?.[namaBab] : BANK_MATERI[namaMateri]);
 
-    // Jika sumber masih berupa Object (misal klik tombol "Semua →" di UUD 1945), ratakan jadi Array
     if (!Array.isArray(sumber) && sumber && typeof sumber === "object") {
       sumber = Object.values(sumber).flat(Infinity);
     }
@@ -996,7 +996,7 @@
     tampilkanSoal();
   }
 
-    function pindahSoal(nomor) {
+  function pindahSoal(nomor) {
     indeks = nomor;
     tampilkanSoal();
   }
@@ -1005,10 +1005,9 @@
     const s = daftarSoalAktif[indeks];
     const jumlahDijawab = jawabanPengguna.filter(j => j !== null).length;
     const persen = Math.round((jumlahDijawab / daftarSoalAktif.length) * 100);
-   const gambarSoal = s.gambar
+    const gambarSoal = s.gambar
       ? `<img src="${urlFoto(s.gambar)}" alt="Gambar soal" style="width:100%; max-width:420px; height:auto; display:block; margin:12px auto 16px; border-radius:12px;" onerror="this.style.display='none'">`
       : "";
-
 
     const navHtml = daftarSoalAktif.map((_, i) => {
       let cls = "no-soal";
@@ -1027,18 +1026,18 @@
           <div class="progress-fill" style="width:${persen}%;"></div>
         </div>
         <div class="info-atas">
-          <span>${cekKategori(judulAktif.replace(" (Perbaikan)", ""))} · ${judulAktif}</span>
+          <span>${cekKategori(judulAktif.replace(" (Perbaikan)", ""))} · ${escapeAttr(judulAktif)}</span>
           <span>Soal ${indeks + 1}/${daftarSoalAktif.length} | Skor: ${skor}</span>
         </div>
         <div class="nav-soal">${navHtml}</div>
-        <h3 style="margin-top:0; font-size:20px; line-height:1.4;">${s.tanya}</h3>
+        <h3 style="margin-top:0; font-size:20px; line-height:1.4;">${escapeAttr(s.tanya)}</h3>
         ${gambarSoal}
         <div id="wadah-pilihan"></div>
         <div id="penjelasan"></div>
         <div class="btn-row">
           <button class="btn-secondary" onclick="tampilkanBeranda()">← Beranda</button>
-          <button class="btn-primary" id="lanjut" style="display:${sudahJawab ? 'inline-block' : 'none'};" onclick="soalBerikutnya()">
-            ${jumlahDijawab === daftarSoalAktif.length ? 'Lihat Hasil →' : 'Lanjut →'}
+          <button class="btn-primary" id="lanjut" style="display:${sudahJawab ? "inline-block" : "none"};" onclick="soalBerikutnya()">
+            ${jumlahDijawab === daftarSoalAktif.length ? "Lihat Hasil →" : "Lanjut →"}
           </button>
         </div>
       </div>
@@ -1060,15 +1059,22 @@
     });
 
     if (sudahJawab) {
-      const box = document.getElementById("penjelasan");
-      box.textContent = s.info;
-      box.style.display = "block";
+      tampilkanPenjelasan(s, jawabanPengguna[indeks] === s.kunci);
     }
   }
 
+  function tampilkanPenjelasan(s, benar) {
+    const box = document.getElementById("penjelasan");
+    box.style.display = "block";
+    box.innerHTML = `
+      <strong>${benar ? "Benar!" : "Kurang tepat."}</strong><br>
+      ${escapeAttr(s.bahas || s.penjelasan || s.info || "Tidak ada catatan pembahasan.")}
+    `;
+  }
+
   function cekJawaban(tombolDipilih, i, s) {
-    const semua = document.querySelectorAll(".pilihan");
-    semua.forEach(t => t.disabled = true);
+    const semua = document.querySelectorAll("#wadah-pilihan .pilihan");
+    semua.forEach(t => (t.disabled = true));
 
     jawabanPengguna[indeks] = i;
     if (i === s.kunci) {
@@ -1076,17 +1082,24 @@
       skor++;
     } else {
       tombolDipilih.classList.add("salah");
-      semua[s.kunci].classList.add("benar");
+      if (semua[s.kunci]) semua[s.kunci].classList.add("benar");
       daftarSalah.push(s);
     }
 
-    const jumlahDijawab = jawabanPengguna.filter(j => j !== null).length;
-    const box = document.getElementById("penjelasan");
-    box.textContent = s.info;
-    box.style.display = "block";
+    tampilkanPenjelasan(s, i === s.kunci);
 
+    const buttons = document.querySelectorAll(".nav-soal .no-soal");
+    buttons.forEach((btn, idxNav) => {
+      btn.classList.remove("aktif", "benar", "salah");
+      if (idxNav === indeks) btn.classList.add("aktif");
+      else if (jawabanPengguna[idxNav] !== null) {
+        btn.classList.add(jawabanPengguna[idxNav] === daftarSoalAktif[idxNav].kunci ? "benar" : "salah");
+      }
+    });
+
+    const jumlahDijawab = jawabanPengguna.filter(j => j !== null).length;
     const btnLanjut = document.getElementById("lanjut");
-    btnLanjut.textContent = jumlahDijawab === daftarSoalAktif.length ? 'Lihat Hasil →' : 'Lanjut →';
+    btnLanjut.textContent = jumlahDijawab === daftarSoalAktif.length ? "Lihat Hasil →" : "Lanjut →";
     btnLanjut.style.display = "inline-block";
   }
 
@@ -1101,40 +1114,51 @@
       indeks = masihAdaKosong;
       tampilkanSoal();
     } else {
-      selesaiMingguIni++;
-      localStorage.setItem("bcpns_selesai", String(selesaiMingguIni));
-      if (BANK_MATERI[judulAktif] && !materiSelesai.includes(judulAktif)) {
-        materiSelesai.push(judulAktif);
-        localStorage.setItem("bcpns_materi_selesai", JSON.stringify(materiSelesai));
-      }
-      const persen = Math.round((skor / daftarSoalAktif.length) * 100);
-      const tombolSalah = daftarSalah.length > 0
-        ? `<button class="btn-primary" style="background:#b91c1c;" onclick="mulaiKuis('${judulAktif} (Perbaikan)', daftarSalah)">Ulangi Soal Salah (${daftarSalah.length})</button>`
-        : "";
-
-      const namaMateriAsli = judulAktif.replace(" (Perbaikan)", "");
-      const fileRangkuman = GAMBAR_RANGKUMAN[namaMateriAsli];
-      const gambarAkhir = fileRangkuman
-        ? `<img src="${urlFoto(fileRangkuman)}" alt="Rangkuman ${namaMateriAsli.replace(/"/g, '&quot;')}" style="width:100%; max-width:520px; height:auto; margin:16px auto; display:block; border-radius:12px;" onerror="this.style.display='none'">`
-        : "";
-
-      app.innerHTML = `
-        <div class="quiz-wrap" style="text-align:center;">
-          <div class="greeting-top">KUIS SELESAI</div>
-          <h2 style="margin-top:0;">${persen >= 80 ? 'Mantap, pertahankan!' : 'Yuk ulangi biar makin nempel!'}</h2>
-          <p class="subtext">Materi: <b>${judulAktif}</b></p>
-          <p style="font-size:32px; font-weight:800; margin:16px 0; color:var(--purple-dark);">${skor} / ${daftarSoalAktif.length} <span style="font-size:18px; color:var(--text-muted);">(${persen}%)</span></p>
-          ${gambarAkhir}
-          <div class="btn-row" style="justify-content:center;">
-            ${tombolSalah}
-            <button class="btn-primary" onclick="const bagian = '${judulAktif.replace(/'/g, "\\'")}'; mulaiKuis(bagian.split(' — ')[0], null, bagian.split(' — ')[1] || null)">Ulangi Semua</button>
-            <button class="btn-secondary" onclick="tampilkanBeranda()">Ke Beranda</button>
-          </div>
-        </div>
-      `;
+      tampilkanHasil();
     }
   }
-  
+
+  function tampilkanHasil() {
+    const isPerbaikan = judulAktif.includes(" (Perbaikan)");
+    const namaMateriAsli = judulAktif.replace(" (Perbaikan)", "");
+    const namaInduk = namaMateriAsli.split(" — ")[0];
+    const namaBab = namaMateriAsli.split(" — ")[1] || null;
+
+    if (!isPerbaikan) {
+      selesaiMingguIni++;
+      localStorage.setItem("bcpns_selesai", String(selesaiMingguIni));
+      if (BANK_MATERI[namaInduk] && !materiSelesai.includes(namaInduk)) {
+        materiSelesai.push(namaInduk);
+        localStorage.setItem("bcpns_materi_selesai", JSON.stringify(materiSelesai));
+      }
+    }
+
+    const persen = Math.round((skor / daftarSoalAktif.length) * 100);
+    const tombolSalah = daftarSalah.length > 0
+      ? `<button class="btn-primary" style="background:#b91c1c;" onclick='mulaiKuis(${JSON.stringify(namaMateriAsli + " (Perbaikan)")}, daftarSalah)'>Ulangi Soal Salah (${daftarSalah.length})</button>`
+      : "";
+
+    const fileRangkuman = GAMBAR_RANGKUMAN[namaMateriAsli] || GAMBAR_RANGKUMAN[namaInduk];
+    const gambarAkhir = fileRangkuman
+      ? `<img src="${urlFoto(fileRangkuman)}" alt="Rangkuman ${escapeAttr(namaMateriAsli)}" style="width:100%; max-width:520px; height:auto; margin:16px auto; display:block; border-radius:12px;" onerror="this.style.display='none'">`
+      : "";
+
+    app.innerHTML = `
+      <div class="quiz-wrap" style="text-align:center;">
+        <div class="greeting-top">KUIS SELESAI</div>
+        <h2 style="margin-top:0;">${persen >= 80 ? "Mantap, pertahankan!" : "Yuk ulangi biar makin nempel!"}</h2>
+        <p class="subtext">Materi: <b>${escapeAttr(judulAktif)}</b></p>
+        <p style="font-size:32px; font-weight:800; margin:16px 0; color:var(--purple-dark);">${skor} / ${daftarSoalAktif.length} <span style="font-size:18px; color:var(--text-muted);">(${persen}%)</span></p>
+        ${gambarAkhir}
+        <div class="btn-row" style="justify-content:center;">
+          ${tombolSalah}
+          <button class="btn-primary" onclick='mulaiKuis(${JSON.stringify(namaInduk)}, null, ${JSON.stringify(namaBab)})'>Ulangi Semua</button>
+          <button class="btn-secondary" onclick="tampilkanBeranda()">Ke Beranda</button>
+        </div>
+      </div>
+    `;
+  }
+
   tampilkanBeranda();
 </script>
 </body>
