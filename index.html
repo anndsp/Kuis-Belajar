@@ -725,9 +725,10 @@
       const kategori = cekKategori(nama);
       const ikonCadangan = idx % 2 === 1 ? '✓' : '≡';
       const foto = GAMBAR_MATERI[nama];
-     const isiThumb = foto
-        ? `<img src="${urlFoto(foto)}" alt="${nama}" onerror="this.parentElement.innerHTML='${ikonCadangan}'">`
+      const isiThumb = foto
+        ? `<img src="${urlFoto(foto)}" alt="${nama.replace(/"/g, '&quot;')}" onerror="this.replaceWith(Object.assign(document.createElement('span'),{textContent:'${ikonCadangan}'}))">`
         : ikonCadangan;
+
 
 
       // Jika data berupa Object (punya sub-bab, misal UUD 1945)
@@ -807,8 +808,8 @@
     // Cari materi pertama yang belum selesai; kalau sudah semua, balik ke awal
     const kunciAktif = semuaMateri.find(m => !materiSelesai.includes(m)) || semuaMateri[0] || "Sejarah BPUPKI";
     const fileGambar = GAMBAR_MATERI[kunciAktif] || "Piagam Jakarta.jpeg";
-// di <img src="${urlFoto(fileGambar)}" ...>
-
+    <img src="${urlFoto(fileGambar)}" alt="${kunciAktif.replace(/"/g, '&quot;')}" onerror="this.style.display='none'; document.getElementById('hero-fallback').style.display='block';">
+    <span id="hero-fallback" style="display:none; font-size:13px; color:#ddd6fe; text-align:center; padding:12px;">Unggah file ${fileGambar} ke folder img/ di GitHub</span>
 
     const sisa = Math.max(0, targetMingguIni - selesaiMingguIni);
     const namaHari = ["Sen", "Sel", "Rab", "Kam", "Jum", "Sab", "Min"];
@@ -1114,9 +1115,8 @@
       const namaMateriAsli = judulAktif.replace(" (Perbaikan)", "");
       const fileRangkuman = GAMBAR_RANGKUMAN[namaMateriAsli];
       const gambarAkhir = fileRangkuman
-        ? `<img src="${urlFoto(fileRangkuman)}" alt="Rangkuman ${namaMateriAsli}" style="width:100%; max-width:520px; height:auto; margin:16px auto; display:block; border-radius:12px;" onerror="this.style.display='none'">`
+        ? `<img src="${urlFoto(fileRangkuman)}" alt="Rangkuman ${namaMateriAsli.replace(/"/g, '&quot;')}" style="width:100%; max-width:520px; height:auto; margin:16px auto; display:block; border-radius:12px;" onerror="this.style.display='none'">`
         : "";
-
 
       app.innerHTML = `
         <div class="quiz-wrap" style="text-align:center;">
