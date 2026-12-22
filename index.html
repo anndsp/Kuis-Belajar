@@ -639,13 +639,13 @@
     return encodeURI(FOLDER_IMG + namaFile);
   }
 
-  function escapeAttr(teks) {
+    function escapeAttr(teks) {
     return String(teks ?? "")
-      .replace(/&/g, "&")
-      .replace(/"/g, """)
-      .replace(/'/g, "'")
-      .replace(/</g, "<")
-      .replace(/>/g, ">");
+      .replace(/&/g, "&amp;")
+      .replace(/"/g, "&quot;")
+      .replace(/'/g, "&#39;")
+      .replace(/</g, "&lt;")
+      .replace(/>/g, "&gt;");
   }
 
   // Daftar foto sesuai nama kategori di soal.js (opsional)
@@ -979,12 +979,12 @@
     `;
   }
 
- function mulaiDariDataset(el) {
-  const nama = decodeURIComponent(el.dataset.materi || "");
-  const bab = el.dataset.bab ? decodeURIComponent(el.dataset.bab) : null;
-  if (!nama) return;
-  mulaiKuis(nama, null, bab);
-}
+  function mulaiDariDataset(el) {
+    const nama = decodeURIComponent(el.dataset.materi || "");
+    const bab = el.dataset.bab ? decodeURIComponent(el.dataset.bab) : null;
+    if (!nama) return;
+    mulaiKuis(nama, null, bab);
+  }
     
   function mulaiKuis(namaMateri, soalKhusus = null, namaBab = null) {
     setNavAktif("nav-latihan");
