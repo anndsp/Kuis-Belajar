@@ -633,12 +633,18 @@
 
   const FOLDER_IMG = "img/";
 
-  function urlFoto(namaFile) {
-    if (!namaFile) return "";
-    if (/^(https?:\/\/|\/|\.\/|img\/)/i.test(namaFile)) return encodeURI(namaFile);
-    return encodeURI(FOLDER_IMG + namaFile);
-  }
+function urlFoto(namaFile) {
+  if (!namaFile) return "";
+  if (/^(https?:\/\/|\/|\.\/)/i.test(namaFile)) return encodeURI(namaFile);
 
+  const bersih = namaFile.replace(/^img\//i, "");
+  const parts = bersih.split("/");
+  const namaAsli = parts.pop();
+  const prefix = parts.length ? parts.map(encodeURIComponent).join("/") + "/" : "";
+
+  return FOLDER_IMG + prefix + encodeURIComponent(namaAsli);
+}
+    
     function escapeAttr(teks) {
     return String(teks ?? "")
       .replace(/&/g, "&amp;")
