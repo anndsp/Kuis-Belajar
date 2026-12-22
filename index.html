@@ -740,15 +740,17 @@
       if (adalahGrup) {
         const grupId = `grup-${idx}`;
         const daftarBab = Object.keys(dataMateri);
+        const encNama = encodeURIComponent(nama);
         const subbabHtml = daftarBab.map(bab => {
           const jmlBab = hitungTotalSoal(dataMateri[bab]);
+          const encBab = encodeURIComponent(bab);
           return `
             <div class="subbab-item">
               <div>
                 <h5>${escapeAttr(bab)}</h5>
                 <div class="latihan-info">${jmlBab} soal · ±${Math.max(3, Math.ceil(jmlBab * 1.5))} menit</div>
               </div>
-              <button class="btn-outline" onclick='mulaiKuis(${JSON.stringify(nama)}, null, ${JSON.stringify(bab)})'>Mulai kuis →</button>
+              <button class="btn-outline" data-materi="${encNama}" data-bab="${encBab}" onclick="mulaiDariDataset(this)">Mulai kuis →</button>
             </div>
           `;
         }).join("");
@@ -765,7 +767,7 @@
             </div>
             <div style="display:flex; gap:8px; flex-wrap:wrap;">
               <button class="btn-outline" onclick="toggleGrup('${grupId}')">Pilih Bab ▼</button>
-              <button class="btn-primary" onclick='mulaiKuis(${JSON.stringify(nama)})'>Semua →</button>
+              <button class="btn-primary" data-materi="${encNama}" onclick="mulaiDariDataset(this)">Semua →</button>
             </div>
           </div>
           <div class="grup-bab" id="${grupId}">
@@ -774,6 +776,7 @@
         `;
       }
 
+      const encNama = encodeURIComponent(nama);
       return `
         <div class="latihan-card">
           <div class="latihan-left">
@@ -784,7 +787,7 @@
               <div class="latihan-info">${jumlah} soal · ±${estimasi} menit</div>
             </div>
           </div>
-          <button class="btn-outline" onclick='mulaiKuis(${JSON.stringify(nama)})'>Mulai kuis →</button>
+          <button class="btn-outline" data-materi="${encNama}" onclick="mulaiDariDataset(this)">Mulai kuis →</button>
         </div>
       `;
     }).join("");
@@ -803,7 +806,7 @@
       </div>
     `;
   }
-
+    
   function tampilkanBeranda() {
     setNavAktif("nav-beranda");
     const semuaMateri = Object.keys(BANK_MATERI);
@@ -841,7 +844,7 @@
             <div class="pill-lanjut">📖 LANJUT BELAJAR</div>
             <h2>${escapeAttr(kunciAktif)}</h2>
             <div class="hero-meta">${cekKategori(kunciAktif)} · LATIHAN INTERAKTIF</div>
-            <button class="btn-lime" onclick='mulaiKuis(${JSON.stringify(kunciAktif)})'>Lanjutkan Kuis →</button>
+           <button class="btn-lime" id="btn-lanjut-hero">Lanjutkan Kuis →</button>
           </div>
           <div class="hero-img-box">
             <img src="${urlFoto(fileGambar)}" alt="${altHero}" onerror="this.style.display='none'; document.getElementById('hero-fallback').style.display='block';">
@@ -931,6 +934,9 @@
         <button class="btn-secondary" onclick="tampilkanBeranda()">← Kembali ke Beranda</button>
       </div>
     `;
+   document.getElementById("btn-lanjut-hero")?.addEventListener("click", () => {
+  mulaiKuis(kunciAktif);
+}); 
   }
 
   function tampilkanLatihan(kategori = "SEMUA") {
@@ -973,6 +979,13 @@
     `;
   }
 
+ function mulaiDariDataset(el) {
+  const nama = decodeURIComponent(el.dataset.materi || "");
+  const bab = el.dataset.bab ? decodeURIComponent(el.dataset.bab) : null;
+  if (!nama) return;
+  mulaiKuis(nama, null, bab);
+}
+    
   function mulaiKuis(namaMateri, soalKhusus = null, namaBab = null) {
     setNavAktif("nav-latihan");
     judulAktif = namaBab ? `${namaMateri} — ${namaBab}` : namaMateri;
