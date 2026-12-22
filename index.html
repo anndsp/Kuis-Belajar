@@ -808,8 +808,7 @@
     // Cari materi pertama yang belum selesai; kalau sudah semua, balik ke awal
     const kunciAktif = semuaMateri.find(m => !materiSelesai.includes(m)) || semuaMateri[0] || "Sejarah BPUPKI";
     const fileGambar = GAMBAR_MATERI[kunciAktif] || "Piagam Jakarta.jpeg";
-    <img src="${urlFoto(fileGambar)}" alt="${kunciAktif.replace(/"/g, '&quot;')}" onerror="this.style.display='none'; document.getElementById('hero-fallback').style.display='block';">
-    <span id="hero-fallback" style="display:none; font-size:13px; color:#ddd6fe; text-align:center; padding:12px;">Unggah file ${fileGambar} ke folder img/ di GitHub</span>
+    const altHero = kunciAktif.replace(/"/g, """);
 
     const sisa = Math.max(0, targetMingguIni - selesaiMingguIni);
     const namaHari = ["Sen", "Sel", "Rab", "Kam", "Jum", "Sab", "Min"];
@@ -843,10 +842,11 @@
             <div class="hero-meta">TWK · LATIHAN INTERAKTIF</div>
             <button class="btn-lime" onclick="mulaiKuis('${kunciAktif}')">Lanjutkan Kuis →</button>
           </div>
-          <div class="hero-img-box">
-            <img src="${fileGambar}" alt="${kunciAktif}" onerror="this.style.display='none'; this.parentElement.innerHTML='<span style=\\'font-size:13px; color:#ddd6fe; text-align:center; padding:12px;\\'>Unggah file ${fileGambar} ke GitHub untuk menampilkan ilustrasi</span>'">
+            <div class="hero-img-box">
+            <img src="${urlFoto(fileGambar)}" alt="${altHero}" onerror="this.style.display='none'; document.getElementById('hero-fallback').style.display='block';">
+            <span id="hero-fallback" style="display:none; font-size:13px; color:#ddd6fe; text-align:center; padding:12px;">Unggah file ${fileGambar} ke folder img/ di GitHub</span>
           </div>
-        </div>
+
 
         <div class="target-card">
           <div>
